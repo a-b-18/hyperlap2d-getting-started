@@ -24,12 +24,12 @@ public class GwtLauncher extends GwtApplication {
 		}
 
 	@Override
-	public void onModuleLoad() {
+	public void onModuleLoad () {
 		FreetypeInjector.inject(new OnCompletion() {
 			public void run () {
 				// Replace HtmlLauncher with the class name
 				// If your class is called FooBar.java than the line should be FooBar.super.onModuleLoad();
-				GwtLauncher.super.onModuleLoad();
+				HtmlLauncher.super.onModuleLoad();
 			}
 		});
 	}

@@ -47,6 +47,9 @@ dependencies {
 	implementation "com.github.intrigus.gdx-freetype-gwt:gdx-freetype-gwt:$freefontTypeGwtVersion:sources"
 	implementation "com.github.tommyettinger:regexodus:$regExodusVersion:sources"
 	implementation "com.rafaskoberg.gdx:typing-label:$typingLabelVersion:sources"
+
+	implementation "com.github.intrigus.gdx-freetype-gwt:gdx-freetype-gwt:$version"
+	implementation "com.github.intrigus.gdx-freetype-gwt:gdx-freetype-gwt:$version:sources"
 }
 
 import org.akhikhl.gretty.AppBeforeIntegrationTestTask
