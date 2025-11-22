@@ -1,2059 +1,2073 @@
 pack.png
-	size: 4096, 4096
+	size: 2048, 2048
 	filter: Linear, Linear
+Background
+	bounds: 903, 1431, 800, 600
 Bravura_0x0000
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x0020
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x1D159
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x1D173
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x1D174
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x1D175
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x1D176
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x1D177
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x1D178
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x1D179
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x1D17A
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE07F
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE0A5
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE8E0
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE8E1
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE8E2
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE8E3
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE8E4
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE8E5
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE8E6
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0xE8E7
-	bounds: 1, 3251, 128, 128
+	bounds: 1705, 1903, 128, 128
 Bravura_0x00BC
-	bounds: 903, 3949, 128, 128
+	bounds: 1835, 1903, 128, 128
 Bravura_0x00BD
-	bounds: 1, 3121, 128, 128
+	bounds: 1705, 1773, 128, 128
 Bravura_0x00BE
-	bounds: 131, 3251, 128, 128
+	bounds: 1835, 1773, 128, 128
 Bravura_0x1D100
-	bounds: 903, 3819, 128, 128
+	bounds: 1705, 1643, 128, 128
 Bravura_0x1D101
-	bounds: 1033, 3949, 128, 128
+	bounds: 1835, 1643, 128, 128
 Bravura_0x1D102
-	bounds: 1, 2991, 128, 128
+	bounds: 1705, 1513, 128, 128
 Bravura_0x1D103
-	bounds: 131, 3121, 128, 128
+	bounds: 1835, 1513, 128, 128
 Bravura_0x1D104
-	bounds: 261, 3251, 128, 128
+	bounds: 1705, 1383, 128, 128
 Bravura_0x1D105
-	bounds: 903, 3689, 128, 128
+	bounds: 1835, 1383, 128, 128
 Bravura_0x1D106
-	bounds: 1033, 3819, 128, 128
+	bounds: 903, 1301, 128, 128
 Bravura_0x1D107
-	bounds: 1163, 3949, 128, 128
+	bounds: 1033, 1301, 128, 128
 Bravura_0x1D108
-	bounds: 1, 2861, 128, 128
+	bounds: 1163, 1301, 128, 128
 Bravura_0x1D109
-	bounds: 131, 2991, 128, 128
+	bounds: 1293, 1301, 128, 128
 Bravura_0x1D10A
-	bounds: 261, 3121, 128, 128
+	bounds: 1423, 1301, 128, 128
 Bravura_0x1D10B
-	bounds: 391, 3251, 128, 128
+	bounds: 1553, 1301, 128, 128
 Bravura_0x1D10C
-	bounds: 903, 3559, 128, 128
+	bounds: 1683, 1253, 128, 128
 Bravura_0x1D10D
-	bounds: 1033, 3689, 128, 128
+	bounds: 1813, 1253, 128, 128
 Bravura_0x1D10E
-	bounds: 1163, 3819, 128, 128
+	bounds: 1, 1205, 128, 128
 Bravura_0x1D10F
-	bounds: 1293, 3949, 128, 128
+	bounds: 131, 1205, 128, 128
 Bravura_0x1D110
-	bounds: 1, 2731, 128, 128
+	bounds: 261, 1205, 128, 128
 Bravura_0xE4C0
-	bounds: 1, 2731, 128, 128
+	bounds: 261, 1205, 128, 128
 Bravura_0x1D111
-	bounds: 131, 2861, 128, 128
+	bounds: 391, 1205, 128, 128
 Bravura_0xE4C1
-	bounds: 131, 2861, 128, 128
+	bounds: 391, 1205, 128, 128
 Bravura_0x1D112
-	bounds: 261, 2991, 128, 128
+	bounds: 521, 1205, 128, 128
 Bravura_0xE4CE
-	bounds: 261, 2991, 128, 128
+	bounds: 521, 1205, 128, 128
 Bravura_0x1D113
-	bounds: 391, 3121, 128, 128
+	bounds: 651, 1205, 128, 128
 Bravura_0xE4D1
-	bounds: 391, 3121, 128, 128
+	bounds: 651, 1205, 128, 128
 Bravura_0x1D114
-	bounds: 521, 3251, 128, 128
-Bravura_0xE000
-	bounds: 521, 3251, 128, 128
-Bravura_0x1D115
-	bounds: 903, 3429, 128, 128
-Bravura_0xE002
-	bounds: 903, 3429, 128, 128
-Bravura_0x1D116
-	bounds: 1033, 3559, 128, 128
-Bravura_0x1D117
-	bounds: 1163, 3689, 128, 128
-Bravura_0x1D118
-	bounds: 1293, 3819, 128, 128
-Bravura_0x1D119
-	bounds: 1423, 3949, 128, 128
-Bravura_0x1D11A
-	bounds: 1, 2601, 128, 128
-Bravura_0x1D11B
-	bounds: 131, 2731, 128, 128
-Bravura_0x1D11C
-	bounds: 261, 2861, 128, 128
-Bravura_0x1D11D
-	bounds: 391, 2991, 128, 128
-Bravura_0x1D11E
-	bounds: 521, 3121, 128, 128
-Bravura_0x1D11F
-	bounds: 651, 3251, 128, 128
-Bravura_0x1D120
-	bounds: 1033, 3429, 128, 128
-Bravura_0x1D121
-	bounds: 1163, 3559, 128, 128
-Bravura_0xE05C
-	bounds: 1163, 3559, 128, 128
-Bravura_0x1D122
-	bounds: 1293, 3689, 128, 128
-Bravura_0x1D123
-	bounds: 1423, 3819, 128, 128
-Bravura_0x1D124
-	bounds: 1553, 3949, 128, 128
-Bravura_0x1D125
-	bounds: 1, 2471, 128, 128
-Bravura_0x1D126
-	bounds: 131, 2601, 128, 128
-Bravura_0xE06A
-	bounds: 131, 2601, 128, 128
-Bravura_0x1D129
-	bounds: 261, 2731, 128, 128
-Bravura_0xE4EE
-	bounds: 261, 2731, 128, 128
-Bravura_0x1D12A
-	bounds: 391, 2861, 128, 128
-Bravura_0xE0AA
-	bounds: 391, 2861, 128, 128
-Bravura_0x1D12B
-	bounds: 521, 2991, 128, 128
-Bravura_0x1D12C
-	bounds: 651, 3121, 128, 128
-Bravura_0x1D12D
-	bounds: 1163, 3429, 128, 128
-Bravura_0x1D12E
-	bounds: 1293, 3559, 128, 128
-Bravura_0x1D12F
-	bounds: 1423, 3689, 128, 128
-Bravura_0x1D130
-	bounds: 1553, 3819, 128, 128
-Bravura_0x1D131
-	bounds: 1683, 3949, 128, 128
-Bravura_0x1D132
-	bounds: 1, 2341, 128, 128
-Bravura_0x1D133
-	bounds: 131, 2471, 128, 128
-Bravura_0x1D134
-	bounds: 261, 2601, 128, 128
-Bravura_0xE08A
-	bounds: 261, 2601, 128, 128
-Bravura_0x1D135
-	bounds: 391, 2731, 128, 128
-Bravura_0xE08B
-	bounds: 391, 2731, 128, 128
-Bravura_0x1D136
-	bounds: 521, 2861, 128, 128
-Bravura_0x1D137
-	bounds: 651, 2991, 128, 128
-Bravura_0x1D138
-	bounds: 1293, 3429, 128, 128
-Bravura_0x1D139
-	bounds: 1423, 3559, 128, 128
-Bravura_0x1D13A
-	bounds: 1553, 3689, 128, 128
-Bravura_0xE4E2
-	bounds: 1553, 3689, 128, 128
-Bravura_0x1D13B
-	bounds: 1683, 3819, 128, 128
-Bravura_0x1D13C
-	bounds: 1683, 3819, 128, 128
-Bravura_0xE4E3
-	bounds: 1683, 3819, 128, 128
-Bravura_0xE4E4
-	bounds: 1683, 3819, 128, 128
-Bravura_0x1D13D
-	bounds: 1813, 3949, 128, 128
-Bravura_0xE4E5
-	bounds: 1813, 3949, 128, 128
-Bravura_0x1D13E
-	bounds: 1, 2211, 128, 128
-Bravura_0xE4E6
-	bounds: 1, 2211, 128, 128
-Bravura_0x1D13F
-	bounds: 131, 2341, 128, 128
-Bravura_0xE4E7
-	bounds: 131, 2341, 128, 128
-Bravura_0x1D140
-	bounds: 261, 2471, 128, 128
-Bravura_0xE4E8
-	bounds: 261, 2471, 128, 128
-Bravura_0x1D141
-	bounds: 391, 2601, 128, 128
-Bravura_0xE4E9
-	bounds: 391, 2601, 128, 128
-Bravura_0x1D142
-	bounds: 521, 2731, 128, 128
-Bravura_0xE4EA
-	bounds: 521, 2731, 128, 128
-Bravura_0x1D143
-	bounds: 651, 2861, 128, 128
-Bravura_0x1D144
-	bounds: 1423, 3429, 128, 128
-Bravura_0x1D145
-	bounds: 1553, 3559, 128, 128
-Bravura_0x1D146
-	bounds: 1683, 3689, 128, 128
-Bravura_0x1D147
-	bounds: 1813, 3819, 128, 128
-Bravura_0x1D148
-	bounds: 1943, 3949, 128, 128
-Bravura_0x1D149
-	bounds: 1, 2081, 128, 128
-Bravura_0x1D14A
-	bounds: 131, 2211, 128, 128
-Bravura_0x1D14B
-	bounds: 261, 2341, 128, 128
-Bravura_0x1D14C
-	bounds: 391, 2471, 128, 128
-Bravura_0x1D14D
-	bounds: 521, 2601, 128, 128
-Bravura_0x1D14E
-	bounds: 651, 2731, 128, 128
-Bravura_0x1D14F
-	bounds: 1553, 3429, 128, 128
-Bravura_0x1D150
-	bounds: 1683, 3559, 128, 128
-Bravura_0x1D151
-	bounds: 1813, 3689, 128, 128
-Bravura_0x1D152
-	bounds: 1943, 3819, 128, 128
-Bravura_0x1D153
-	bounds: 2073, 3949, 128, 128
-Bravura_0x1D154
-	bounds: 1, 1951, 128, 128
-Bravura_0x1D155
-	bounds: 131, 2081, 128, 128
-Bravura_0x1D156
-	bounds: 261, 2211, 128, 128
-Bravura_0xE0CE
-	bounds: 261, 2211, 128, 128
-Bravura_0x1D157
-	bounds: 391, 2341, 128, 128
-Bravura_0x1D158
-	bounds: 521, 2471, 128, 128
-Bravura_0x1D15A
-	bounds: 651, 2601, 128, 128
-Bravura_0x1D15B
-	bounds: 1683, 3429, 128, 128
-Bravura_0x1D15C
-	bounds: 1813, 3559, 128, 128
-Bravura_0xE1D0
-	bounds: 1813, 3559, 128, 128
-Bravura_0x1D15D
-	bounds: 1943, 3689, 128, 128
-Bravura_0xE1D2
-	bounds: 1943, 3689, 128, 128
-Bravura_0x1D15E
-	bounds: 2073, 3819, 128, 128
-Bravura_0xE1D3
-	bounds: 2073, 3819, 128, 128
-Bravura_0x1D15F
-	bounds: 2203, 3949, 128, 128
-Bravura_0x2669
-	bounds: 2203, 3949, 128, 128
-Bravura_0xE1D5
-	bounds: 2203, 3949, 128, 128
-Bravura_0x1D160
-	bounds: 1, 1821, 128, 128
-Bravura_0x266A
-	bounds: 1, 1821, 128, 128
-Bravura_0xE1D7
-	bounds: 1, 1821, 128, 128
-Bravura_0x1D161
-	bounds: 131, 1951, 128, 128
-Bravura_0xE1D9
-	bounds: 131, 1951, 128, 128
-Bravura_0x1D162
-	bounds: 261, 2081, 128, 128
-Bravura_0xE1DB
-	bounds: 261, 2081, 128, 128
-Bravura_0x1D163
-	bounds: 391, 2211, 128, 128
-Bravura_0xE1DD
-	bounds: 391, 2211, 128, 128
-Bravura_0x1D164
-	bounds: 521, 2341, 128, 128
-Bravura_0xE1DF
-	bounds: 521, 2341, 128, 128
-Bravura_0x1D165
-	bounds: 651, 2471, 128, 128
-Bravura_0x1D166
-	bounds: 1813, 3429, 128, 128
-Bravura_0x1D167
-	bounds: 1943, 3559, 128, 128
-Bravura_0x1D16A
-	bounds: 1943, 3559, 128, 128
-Bravura_0x1D168
-	bounds: 2073, 3689, 128, 128
-Bravura_0x1D16B
-	bounds: 2073, 3689, 128, 128
-Bravura_0x1D169
-	bounds: 2203, 3819, 128, 128
-Bravura_0x1D16C
-	bounds: 2203, 3819, 128, 128
-Bravura_0x1D16D
-	bounds: 2333, 3949, 128, 128
-Bravura_0x1D16E
-	bounds: 1, 1691, 128, 128
-Bravura_0x1D16F
-	bounds: 131, 1821, 128, 128
-Bravura_0x1D170
-	bounds: 261, 1951, 128, 128
-Bravura_0x1D171
-	bounds: 391, 2081, 128, 128
-Bravura_0x1D172
-	bounds: 521, 2211, 128, 128
-Bravura_0x1D17B
-	bounds: 651, 2341, 128, 128
-Bravura_0xE4A0
-	bounds: 651, 2341, 128, 128
-Bravura_0x1D17C
-	bounds: 1943, 3429, 128, 128
-Bravura_0x1D17D
-	bounds: 2073, 3559, 128, 128
-Bravura_0xE4A4
-	bounds: 2073, 3559, 128, 128
-Bravura_0x1D17E
-	bounds: 2203, 3689, 128, 128
-Bravura_0xE4A6
-	bounds: 2203, 3689, 128, 128
-Bravura_0x1D17F
-	bounds: 2333, 3819, 128, 128
-Bravura_0xE4AC
-	bounds: 2333, 3819, 128, 128
-Bravura_0x1D180
-	bounds: 2463, 3949, 128, 128
-Bravura_0x1D181
-	bounds: 1, 1561, 128, 128
-Bravura_0x1D182
-	bounds: 131, 1691, 128, 128
-Bravura_0x1D183
-	bounds: 261, 1821, 128, 128
-Bravura_0x1D184
-	bounds: 391, 1951, 128, 128
-Bravura_0x1D185
-	bounds: 521, 2081, 128, 128
-Bravura_0xE5D0
-	bounds: 521, 2081, 128, 128
-Bravura_0xE5D4
-	bounds: 521, 2081, 128, 128
-Bravura_0x1D186
-	bounds: 651, 2211, 128, 128
-Bravura_0xE5D7
-	bounds: 651, 2211, 128, 128
-Bravura_0xE5E0
-	bounds: 651, 2211, 128, 128
-Bravura_0x1D187
-	bounds: 2073, 3429, 128, 128
-Bravura_0xE5E1
-	bounds: 2073, 3429, 128, 128
-Bravura_0x1D188
-	bounds: 2203, 3559, 128, 128
-Bravura_0xE5E2
-	bounds: 2203, 3559, 128, 128
-Bravura_0x1D189
-	bounds: 2333, 3689, 128, 128
-Bravura_0xE5E3
-	bounds: 2333, 3689, 128, 128
-Bravura_0x1D18A
-	bounds: 2463, 3819, 128, 128
-Bravura_0xE5F0
-	bounds: 2463, 3819, 128, 128
-Bravura_0x1D18B
-	bounds: 2593, 3949, 128, 128
-Bravura_0xE5F2
-	bounds: 2593, 3949, 128, 128
-Bravura_0x1D18C
-	bounds: 1, 1431, 128, 128
-Bravura_0x1D18D
-	bounds: 131, 1561, 128, 128
-Bravura_0x1D18E
-	bounds: 261, 1691, 128, 128
-Bravura_0x1D18F
-	bounds: 391, 1821, 128, 128
-Bravura_0x1D190
-	bounds: 521, 1951, 128, 128
-Bravura_0x1D191
-	bounds: 651, 2081, 128, 128
-Bravura_0x1D192
-	bounds: 2203, 3429, 128, 128
-Bravura_0x1D193
-	bounds: 2333, 3559, 128, 128
-Bravura_0x1D194
-	bounds: 2463, 3689, 128, 128
-Bravura_0x1D195
-	bounds: 2593, 3819, 128, 128
-Bravura_0x1D196
-	bounds: 2723, 3949, 128, 128
-Bravura_0x1D197
-	bounds: 1, 1301, 128, 128
-Bravura_0x1D198
-	bounds: 131, 1431, 128, 128
-Bravura_0x1D199
-	bounds: 261, 1561, 128, 128
-Bravura_0x1D19A
-	bounds: 391, 1691, 128, 128
-Bravura_0x1D19B
-	bounds: 521, 1821, 128, 128
-Bravura_0x1D19C
-	bounds: 651, 1951, 128, 128
-Bravura_0x1D19D
-	bounds: 2333, 3429, 128, 128
-Bravura_0x1D19E
-	bounds: 2463, 3559, 128, 128
-Bravura_0x1D19F
-	bounds: 2593, 3689, 128, 128
-Bravura_0x1D1A0
-	bounds: 2723, 3819, 128, 128
-Bravura_0x1D1A1
-	bounds: 2853, 3949, 128, 128
-Bravura_0x1D1A2
-	bounds: 1, 1171, 128, 128
-Bravura_0x1D1A3
-	bounds: 131, 1301, 128, 128
-Bravura_0x1D1A4
-	bounds: 261, 1431, 128, 128
-Bravura_0x1D1A5
-	bounds: 391, 1561, 128, 128
-Bravura_0x1D1A6
-	bounds: 521, 1691, 128, 128
-Bravura_0x1D1A7
-	bounds: 651, 1821, 128, 128
-Bravura_0x1D1A8
-	bounds: 2463, 3429, 128, 128
-Bravura_0x1D1A9
-	bounds: 2593, 3559, 128, 128
-Bravura_0x1D1AA
-	bounds: 2723, 3689, 128, 128
-Bravura_0x1D1AB
-	bounds: 2853, 3819, 128, 128
-Bravura_0xE4D0
-	bounds: 2853, 3819, 128, 128
-Bravura_0x1D1AC
-	bounds: 2983, 3949, 128, 128
-Bravura_0x1D1AD
-	bounds: 1, 1041, 128, 128
-Bravura_0x1D1AE
-	bounds: 131, 1171, 128, 128
-Bravura_0x1D1AF
-	bounds: 261, 1301, 128, 128
-Bravura_0xE7F0
-	bounds: 261, 1301, 128, 128
-Bravura_0x1D1B0
-	bounds: 391, 1431, 128, 128
-Bravura_0x1D1B1
-	bounds: 521, 1561, 128, 128
-Bravura_0x1D1B2
-	bounds: 651, 1691, 128, 128
-Bravura_0x1D1B3
-	bounds: 2593, 3429, 128, 128
-Bravura_0x1D1B4
-	bounds: 2723, 3559, 128, 128
-Bravura_0x1D1B5
-	bounds: 2853, 3689, 128, 128
-Bravura_0x1D1B6
-	bounds: 2983, 3819, 128, 128
-Bravura_0x1D1B7
-	bounds: 3113, 3949, 128, 128
-Bravura_0x1D1B8
-	bounds: 1, 911, 128, 128
-Bravura_0x1D1B9
-	bounds: 131, 1041, 128, 128
-Bravura_0x1D1BA
-	bounds: 261, 1171, 128, 128
-Bravura_0x1D1BB
-	bounds: 391, 1301, 128, 128
-Bravura_0x1D1BC
-	bounds: 521, 1431, 128, 128
-Bravura_0x1D1BD
-	bounds: 651, 1561, 128, 128
-Bravura_0x1D1BE
-	bounds: 2723, 3429, 128, 128
-Bravura_0x1D1C0
-	bounds: 2723, 3429, 128, 128
-Bravura_0x1D1BF
-	bounds: 2853, 3559, 128, 128
-Bravura_0x1D1C1
-	bounds: 2983, 3689, 128, 128
-Bravura_0x1D1C2
-	bounds: 3113, 3819, 128, 128
-Bravura_0x1D1C3
-	bounds: 3243, 3949, 128, 128
-Bravura_0x1D1C4
-	bounds: 1, 781, 128, 128
-Bravura_0x1D1C5
-	bounds: 1, 781, 128, 128
-Bravura_0x1D1C6
-	bounds: 131, 911, 128, 128
-Bravura_0x1D1C7
-	bounds: 261, 1041, 128, 128
-Bravura_0x1D1C8
-	bounds: 391, 1171, 128, 128
-Bravura_0x1D1C9
-	bounds: 521, 1301, 128, 128
-Bravura_0x1D1CA
-	bounds: 651, 1431, 128, 128
-Bravura_0x1D1CB
-	bounds: 2853, 3429, 128, 128
-Bravura_0x1D1CC
-	bounds: 2983, 3559, 128, 128
-Bravura_0x1D1CD
-	bounds: 3113, 3689, 128, 128
-Bravura_0x1D1CE
-	bounds: 3243, 3819, 128, 128
-Bravura_0x1D1CF
-	bounds: 3373, 3949, 128, 128
-Bravura_0x1D1D0
-	bounds: 1, 651, 128, 128
-Bravura_0x1D1D1
-	bounds: 131, 781, 128, 128
-Bravura_0x1D1D2
-	bounds: 261, 911, 128, 128
-Bravura_0x1D1D3
-	bounds: 391, 1041, 128, 128
-Bravura_0x1D1D4
-	bounds: 521, 1171, 128, 128
-Bravura_0x1D1D5
-	bounds: 651, 1301, 128, 128
-Bravura_0x1D1D6
-	bounds: 2983, 3429, 128, 128
-Bravura_0x1D1D7
-	bounds: 3113, 3559, 128, 128
-Bravura_0x1D1D8
-	bounds: 3243, 3689, 128, 128
-Bravura_0x1D1D9
-	bounds: 3373, 3819, 128, 128
-Bravura_0x1D1DA
-	bounds: 3503, 3949, 128, 128
-Bravura_0x1D1DB
-	bounds: 1, 521, 128, 128
-Bravura_0x1D1DC
-	bounds: 131, 651, 128, 128
-Bravura_0x1D1DD
-	bounds: 261, 781, 128, 128
-Bravura_0x1D1DE
-	bounds: 391, 911, 128, 128
-Bravura_0x1D1DF
-	bounds: 521, 1041, 128, 128
-Bravura_0x1D1E0
-	bounds: 651, 1171, 128, 128
-Bravura_0x1D1E1
-	bounds: 3113, 3429, 128, 128
-Bravura_0x1D1E2
-	bounds: 3243, 3559, 128, 128
-Bravura_0x1D1E3
-	bounds: 3373, 3689, 128, 128
-Bravura_0x1D1E4
-	bounds: 3503, 3819, 128, 128
-Bravura_0x1D1E5
-	bounds: 3633, 3949, 128, 128
-Bravura_0x1D1E6
-	bounds: 1, 391, 128, 128
-Bravura_0x1D1E7
-	bounds: 131, 521, 128, 128
-Bravura_0x1D1E8
-	bounds: 261, 651, 128, 128
-Bravura_0x215B
-	bounds: 391, 781, 128, 128
-Bravura_0x266B
-	bounds: 521, 911, 128, 128
-Bravura_0x266C
-	bounds: 651, 1041, 128, 128
-Bravura_0x266D
-	bounds: 3243, 3429, 128, 128
-Bravura_0x266E
-	bounds: 3373, 3559, 128, 128
-Bravura_0x266F
-	bounds: 3503, 3689, 128, 128
-Bravura_0xE001
-	bounds: 3633, 3819, 128, 128
-Bravura_0xE003
-	bounds: 3763, 3949, 128, 128
-Bravura_0xE004
-	bounds: 1, 261, 128, 128
-Bravura_0xE005
-	bounds: 131, 391, 128, 128
-Bravura_0xE006
-	bounds: 261, 521, 128, 128
-Bravura_0xE007
-	bounds: 391, 651, 128, 128
-Bravura_0xE008
-	bounds: 521, 781, 128, 128
-Bravura_0xE009
-	bounds: 651, 911, 128, 128
-Bravura_0xE00A
-	bounds: 3373, 3429, 128, 128
-Bravura_0xE00B
-	bounds: 3503, 3559, 128, 128
-Bravura_0xE00C
-	bounds: 3633, 3689, 128, 128
-Bravura_0xE00D
-	bounds: 3763, 3819, 128, 128
-Bravura_0xE01A
-	bounds: 3893, 3949, 128, 128
-Bravura_0xE01B
-	bounds: 1, 131, 128, 128
-Bravura_0xE01C
-	bounds: 131, 261, 128, 128
-Bravura_0xE01D
-	bounds: 261, 391, 128, 128
-Bravura_0xE01E
-	bounds: 391, 521, 128, 128
-Bravura_0xE01F
-	bounds: 521, 651, 128, 128
-Bravura_0xE04A
-	bounds: 651, 781, 128, 128
-Bravura_0xE04B
-	bounds: 3503, 3429, 128, 128
-Bravura_0xE04C
-	bounds: 3633, 3559, 128, 128
-Bravura_0xE04D
-	bounds: 3763, 3689, 128, 128
-Bravura_0xE05A
-	bounds: 3893, 3819, 128, 128
-Bravura_0xE05B
-	bounds: 1, 1, 128, 128
-Bravura_0xE05D
-	bounds: 131, 131, 128, 128
-Bravura_0xE05E
-	bounds: 261, 261, 128, 128
-Bravura_0xE05F
-	bounds: 391, 391, 128, 128
-Bravura_0xE06B
-	bounds: 521, 521, 128, 128
-Bravura_0xE06C
-	bounds: 651, 651, 128, 128
-Bravura_0xE06D
-	bounds: 3633, 3429, 128, 128
-Bravura_0xE06E
-	bounds: 3763, 3559, 128, 128
-Bravura_0xE06F
-	bounds: 3893, 3689, 128, 128
-Bravura_0xE07A
-	bounds: 131, 1, 128, 128
-Bravura_0xE07B
-	bounds: 261, 131, 128, 128
-Bravura_0xE07C
-	bounds: 391, 261, 128, 128
-Bravura_0xE07D
-	bounds: 521, 391, 128, 128
-Bravura_0xE07E
-	bounds: 651, 521, 128, 128
-Bravura_0xE08C
-	bounds: 3763, 3429, 128, 128
-Bravura_0xE08D
-	bounds: 3893, 3559, 128, 128
-Bravura_0xE08E
-	bounds: 261, 1, 128, 128
-Bravura_0xE08F
-	bounds: 391, 131, 128, 128
-Bravura_0xE0A0
-	bounds: 521, 261, 128, 128
-Bravura_0xE0A1
-	bounds: 651, 391, 128, 128
-Bravura_0xE0A2
-	bounds: 3893, 3429, 128, 128
-Bravura_0xE0A3
-	bounds: 391, 1, 128, 128
-Bravura_0xE0A4
-	bounds: 521, 131, 128, 128
-Bravura_0xE0A6
-	bounds: 651, 261, 128, 128
-Bravura_0xE0A7
-	bounds: 521, 1, 128, 128
-Bravura_0xE0A8
-	bounds: 651, 131, 128, 128
-Bravura_0xE0A9
-	bounds: 651, 1, 128, 128
-Bravura_0xE0AB
-	bounds: 781, 3251, 128, 128
-Bravura_0xE0AC
-	bounds: 781, 3121, 128, 128
-Bravura_0xE0AD
-	bounds: 781, 2991, 128, 128
-Bravura_0xE0AE
-	bounds: 781, 2861, 128, 128
-Bravura_0xE0AF
-	bounds: 781, 2731, 128, 128
-Bravura_0xE0B0
-	bounds: 781, 2601, 128, 128
-Bravura_0xE0B1
-	bounds: 781, 2471, 128, 128
-Bravura_0xE0B2
-	bounds: 781, 2341, 128, 128
-Bravura_0xE0B3
-	bounds: 781, 2211, 128, 128
-Bravura_0xE0B4
-	bounds: 781, 2081, 128, 128
-Bravura_0xE0B5
-	bounds: 781, 1951, 128, 128
-Bravura_0xE0B6
-	bounds: 781, 1821, 128, 128
-Bravura_0xE0B7
-	bounds: 781, 1691, 128, 128
-Bravura_0xE0B8
-	bounds: 781, 1561, 128, 128
-Bravura_0xE0B9
-	bounds: 781, 1431, 128, 128
-Bravura_0xE0BA
-	bounds: 781, 1301, 128, 128
-Bravura_0xE0BB
 	bounds: 781, 1171, 128, 128
-Bravura_0xE0BC
+Bravura_0xE000
+	bounds: 781, 1171, 128, 128
+Bravura_0x1D115
+	bounds: 911, 1171, 128, 128
+Bravura_0xE002
+	bounds: 911, 1171, 128, 128
+Bravura_0x1D116
+	bounds: 1041, 1171, 128, 128
+Bravura_0x1D117
+	bounds: 1171, 1171, 128, 128
+Bravura_0x1D118
+	bounds: 1301, 1171, 128, 128
+Bravura_0x1D119
+	bounds: 1431, 1171, 128, 128
+Bravura_0x1D11A
+	bounds: 1561, 1123, 128, 128
+Bravura_0x1D11B
+	bounds: 1691, 1123, 128, 128
+Bravura_0x1D11C
+	bounds: 1821, 1123, 128, 128
+Bravura_0x1D11D
+	bounds: 1, 1075, 128, 128
+Bravura_0x1D11E
+	bounds: 131, 1075, 128, 128
+Bravura_0x1D11F
+	bounds: 261, 1075, 128, 128
+Bravura_0x1D120
+	bounds: 391, 1075, 128, 128
+Bravura_0x1D121
+	bounds: 521, 1075, 128, 128
+Bravura_0xE05C
+	bounds: 521, 1075, 128, 128
+Bravura_0x1D122
+	bounds: 651, 1075, 128, 128
+Bravura_0x1D123
 	bounds: 781, 1041, 128, 128
-Bravura_0xE0BD
+Bravura_0x1D124
+	bounds: 911, 1041, 128, 128
+Bravura_0x1D125
+	bounds: 1041, 1041, 128, 128
+Bravura_0x1D126
+	bounds: 1171, 1041, 128, 128
+Bravura_0xE06A
+	bounds: 1171, 1041, 128, 128
+Bravura_0x1D129
+	bounds: 1301, 1041, 128, 128
+Bravura_0xE4EE
+	bounds: 1301, 1041, 128, 128
+Bravura_0x1D12A
+	bounds: 1431, 1041, 128, 128
+Bravura_0xE0AA
+	bounds: 1431, 1041, 128, 128
+Bravura_0x1D12B
+	bounds: 1561, 993, 128, 128
+Bravura_0x1D12C
+	bounds: 1691, 993, 128, 128
+Bravura_0x1D12D
+	bounds: 1821, 993, 128, 128
+Bravura_0x1D12E
+	bounds: 1, 945, 128, 128
+Bravura_0x1D12F
+	bounds: 131, 945, 128, 128
+Bravura_0x1D130
+	bounds: 261, 945, 128, 128
+Bravura_0x1D131
+	bounds: 391, 945, 128, 128
+Bravura_0x1D132
+	bounds: 521, 945, 128, 128
+Bravura_0x1D133
+	bounds: 651, 945, 128, 128
+Bravura_0x1D134
 	bounds: 781, 911, 128, 128
-Bravura_0xE0BE
+Bravura_0xE08A
+	bounds: 781, 911, 128, 128
+Bravura_0x1D135
+	bounds: 911, 911, 128, 128
+Bravura_0xE08B
+	bounds: 911, 911, 128, 128
+Bravura_0x1D136
+	bounds: 1041, 911, 128, 128
+Bravura_0x1D137
+	bounds: 1171, 911, 128, 128
+Bravura_0x1D138
+	bounds: 1301, 911, 128, 128
+Bravura_0x1D139
+	bounds: 1431, 911, 128, 128
+Bravura_0x1D13A
+	bounds: 1561, 863, 128, 128
+Bravura_0xE4E2
+	bounds: 1561, 863, 128, 128
+Bravura_0x1D13B
+	bounds: 1691, 863, 128, 128
+Bravura_0x1D13C
+	bounds: 1691, 863, 128, 128
+Bravura_0xE4E3
+	bounds: 1691, 863, 128, 128
+Bravura_0xE4E4
+	bounds: 1691, 863, 128, 128
+Bravura_0x1D13D
+	bounds: 1821, 863, 128, 128
+Bravura_0xE4E5
+	bounds: 1821, 863, 128, 128
+Bravura_0x1D13E
+	bounds: 1, 815, 128, 128
+Bravura_0xE4E6
+	bounds: 1, 815, 128, 128
+Bravura_0x1D13F
+	bounds: 131, 815, 128, 128
+Bravura_0xE4E7
+	bounds: 131, 815, 128, 128
+Bravura_0x1D140
+	bounds: 261, 815, 128, 128
+Bravura_0xE4E8
+	bounds: 261, 815, 128, 128
+Bravura_0x1D141
+	bounds: 391, 815, 128, 128
+Bravura_0xE4E9
+	bounds: 391, 815, 128, 128
+Bravura_0x1D142
+	bounds: 521, 815, 128, 128
+Bravura_0xE4EA
+	bounds: 521, 815, 128, 128
+Bravura_0x1D143
+	bounds: 651, 815, 128, 128
+Bravura_0x1D144
 	bounds: 781, 781, 128, 128
-Bravura_0xE0BF
+Bravura_0x1D145
+	bounds: 911, 781, 128, 128
+Bravura_0x1D146
+	bounds: 1041, 781, 128, 128
+Bravura_0x1D147
+	bounds: 1171, 781, 128, 128
+Bravura_0x1D148
+	bounds: 1301, 781, 128, 128
+Bravura_0x1D149
+	bounds: 1431, 781, 128, 128
+Bravura_0x1D14A
+	bounds: 1561, 733, 128, 128
+Bravura_0x1D14B
+	bounds: 1691, 733, 128, 128
+Bravura_0x1D14C
+	bounds: 1821, 733, 128, 128
+Bravura_0x1D14D
+	bounds: 1, 685, 128, 128
+Bravura_0x1D14E
+	bounds: 131, 685, 128, 128
+Bravura_0x1D14F
+	bounds: 261, 685, 128, 128
+Bravura_0x1D150
+	bounds: 391, 685, 128, 128
+Bravura_0x1D151
+	bounds: 521, 685, 128, 128
+Bravura_0x1D152
+	bounds: 651, 685, 128, 128
+Bravura_0x1D153
 	bounds: 781, 651, 128, 128
-Bravura_0xE0C0
+Bravura_0x1D154
+	bounds: 911, 651, 128, 128
+Bravura_0x1D155
+	bounds: 1041, 651, 128, 128
+Bravura_0x1D156
+	bounds: 1171, 651, 128, 128
+Bravura_0xE0CE
+	bounds: 1171, 651, 128, 128
+Bravura_0x1D157
+	bounds: 1301, 651, 128, 128
+Bravura_0x1D158
+	bounds: 1431, 651, 128, 128
+Bravura_0x1D15A
+	bounds: 1561, 603, 128, 128
+Bravura_0x1D15B
+	bounds: 1691, 603, 128, 128
+Bravura_0x1D15C
+	bounds: 1821, 603, 128, 128
+Bravura_0xE1D0
+	bounds: 1821, 603, 128, 128
+Bravura_0x1D15D
+	bounds: 1, 555, 128, 128
+Bravura_0xE1D2
+	bounds: 1, 555, 128, 128
+Bravura_0x1D15E
+	bounds: 131, 555, 128, 128
+Bravura_0xE1D3
+	bounds: 131, 555, 128, 128
+Bravura_0x1D15F
+	bounds: 261, 555, 128, 128
+Bravura_0x2669
+	bounds: 261, 555, 128, 128
+Bravura_0xE1D5
+	bounds: 261, 555, 128, 128
+Bravura_0x1D160
+	bounds: 391, 555, 128, 128
+Bravura_0x266A
+	bounds: 391, 555, 128, 128
+Bravura_0xE1D7
+	bounds: 391, 555, 128, 128
+Bravura_0x1D161
+	bounds: 521, 555, 128, 128
+Bravura_0xE1D9
+	bounds: 521, 555, 128, 128
+Bravura_0x1D162
+	bounds: 651, 555, 128, 128
+Bravura_0xE1DB
+	bounds: 651, 555, 128, 128
+Bravura_0x1D163
 	bounds: 781, 521, 128, 128
-Bravura_0xE0C1
+Bravura_0xE1DD
+	bounds: 781, 521, 128, 128
+Bravura_0x1D164
+	bounds: 911, 521, 128, 128
+Bravura_0xE1DF
+	bounds: 911, 521, 128, 128
+Bravura_0x1D165
+	bounds: 1041, 521, 128, 128
+Bravura_0x1D166
+	bounds: 1171, 521, 128, 128
+Bravura_0x1D167
+	bounds: 1301, 521, 128, 128
+Bravura_0x1D16A
+	bounds: 1301, 521, 128, 128
+Bravura_0x1D168
+	bounds: 1431, 521, 128, 128
+Bravura_0x1D16B
+	bounds: 1431, 521, 128, 128
+Bravura_0x1D169
+	bounds: 1561, 473, 128, 128
+Bravura_0x1D16C
+	bounds: 1561, 473, 128, 128
+Bravura_0x1D16D
+	bounds: 1691, 473, 128, 128
+Bravura_0x1D16E
+	bounds: 1821, 473, 128, 128
+Bravura_0x1D16F
+	bounds: 1, 425, 128, 128
+Bravura_0x1D170
+	bounds: 131, 425, 128, 128
+Bravura_0x1D171
+	bounds: 261, 425, 128, 128
+Bravura_0x1D172
+	bounds: 391, 425, 128, 128
+Bravura_0x1D17B
+	bounds: 521, 425, 128, 128
+Bravura_0xE4A0
+	bounds: 521, 425, 128, 128
+Bravura_0x1D17C
+	bounds: 651, 425, 128, 128
+Bravura_0x1D17D
 	bounds: 781, 391, 128, 128
-Bravura_0xE0C2
+Bravura_0xE4A4
+	bounds: 781, 391, 128, 128
+Bravura_0x1D17E
+	bounds: 911, 391, 128, 128
+Bravura_0xE4A6
+	bounds: 911, 391, 128, 128
+Bravura_0x1D17F
+	bounds: 1041, 391, 128, 128
+Bravura_0xE4AC
+	bounds: 1041, 391, 128, 128
+Bravura_0x1D180
+	bounds: 1171, 391, 128, 128
+Bravura_0x1D181
+	bounds: 1301, 391, 128, 128
+Bravura_0x1D182
+	bounds: 1431, 391, 128, 128
+Bravura_0x1D183
+	bounds: 1561, 343, 128, 128
+Bravura_0x1D184
+	bounds: 1691, 343, 128, 128
+Bravura_0x1D185
+	bounds: 1821, 343, 128, 128
+Bravura_0xE5D0
+	bounds: 1821, 343, 128, 128
+Bravura_0xE5D4
+	bounds: 1821, 343, 128, 128
+Bravura_0x1D186
+	bounds: 1, 295, 128, 128
+Bravura_0xE5D7
+	bounds: 1, 295, 128, 128
+Bravura_0xE5E0
+	bounds: 1, 295, 128, 128
+Bravura_0x1D187
+	bounds: 131, 295, 128, 128
+Bravura_0xE5E1
+	bounds: 131, 295, 128, 128
+Bravura_0x1D188
+	bounds: 261, 295, 128, 128
+Bravura_0xE5E2
+	bounds: 261, 295, 128, 128
+Bravura_0x1D189
+	bounds: 391, 295, 128, 128
+Bravura_0xE5E3
+	bounds: 391, 295, 128, 128
+Bravura_0x1D18A
+	bounds: 521, 295, 128, 128
+Bravura_0xE5F0
+	bounds: 521, 295, 128, 128
+Bravura_0x1D18B
+	bounds: 651, 295, 128, 128
+Bravura_0xE5F2
+	bounds: 651, 295, 128, 128
+Bravura_0x1D18C
 	bounds: 781, 261, 128, 128
-Bravura_0xE0C3
+Bravura_0x1D18D
+	bounds: 911, 261, 128, 128
+Bravura_0x1D18E
+	bounds: 1041, 261, 128, 128
+Bravura_0x1D18F
+	bounds: 1171, 261, 128, 128
+Bravura_0x1D190
+	bounds: 1301, 261, 128, 128
+Bravura_0x1D191
+	bounds: 1431, 261, 128, 128
+Bravura_0x1D192
+	bounds: 1561, 213, 128, 128
+Bravura_0x1D193
+	bounds: 1691, 213, 128, 128
+Bravura_0x1D194
+	bounds: 1821, 213, 128, 128
+Bravura_0x1D195
+	bounds: 1, 165, 128, 128
+Bravura_0x1D196
+	bounds: 131, 165, 128, 128
+Bravura_0x1D197
+	bounds: 261, 165, 128, 128
+Bravura_0x1D198
+	bounds: 391, 165, 128, 128
+Bravura_0x1D199
+	bounds: 521, 165, 128, 128
+Bravura_0x1D19A
+	bounds: 651, 165, 128, 128
+Bravura_0x1D19B
 	bounds: 781, 131, 128, 128
-Bravura_0xE0C4
+Bravura_0x1D19C
+	bounds: 911, 131, 128, 128
+Bravura_0x1D19D
+	bounds: 1041, 131, 128, 128
+Bravura_0x1D19E
+	bounds: 1171, 131, 128, 128
+Bravura_0x1D19F
+	bounds: 1301, 131, 128, 128
+Bravura_0x1D1A0
+	bounds: 1431, 131, 128, 128
+Bravura_0x1D1A1
+	bounds: 1561, 83, 128, 128
+Bravura_0x1D1A2
+	bounds: 1691, 83, 128, 128
+Bravura_0x1D1A3
+	bounds: 1821, 83, 128, 128
+Bravura_0x1D1A4
+	bounds: 1, 35, 128, 128
+Bravura_0x1D1A5
+	bounds: 131, 35, 128, 128
+Bravura_0x1D1A6
+	bounds: 261, 35, 128, 128
+Bravura_0x1D1A7
+	bounds: 391, 35, 128, 128
+Bravura_0x1D1A8
+	bounds: 521, 35, 128, 128
+Bravura_0x1D1A9
+	bounds: 651, 35, 128, 128
+Bravura_0x1D1AA
 	bounds: 781, 1, 128, 128
-Bravura_0xE0C5
-	bounds: 911, 3299, 128, 128
-Bravura_0xE0C6
-	bounds: 911, 3169, 128, 128
-Bravura_0xE0C7
-	bounds: 1041, 3299, 128, 128
-Bravura_0xE0C8
-	bounds: 911, 3039, 128, 128
-Bravura_0xE0C9
-	bounds: 1041, 3169, 128, 128
-Bravura_0xE0CA
-	bounds: 1171, 3299, 128, 128
-Bravura_0xE0CB
-	bounds: 911, 2909, 128, 128
-Bravura_0xE0CC
-	bounds: 1041, 3039, 128, 128
-Bravura_0xE0CD
-	bounds: 1171, 3169, 128, 128
-Bravura_0xE0CF
-	bounds: 1301, 3299, 128, 128
-Bravura_0xE0D0
-	bounds: 911, 2779, 128, 128
-Bravura_0xE0D1
-	bounds: 1041, 2909, 128, 128
-Bravura_0xE0D2
-	bounds: 1171, 3039, 128, 128
-Bravura_0xE0D3
-	bounds: 1301, 3169, 128, 128
-Bravura_0xE0D4
-	bounds: 1431, 3299, 128, 128
-Bravura_0xE0D5
-	bounds: 911, 2649, 128, 128
-Bravura_0xE0D6
-	bounds: 1041, 2779, 128, 128
-Bravura_0xE0D7
-	bounds: 1171, 2909, 128, 128
-Bravura_0xE0D8
-	bounds: 1301, 3039, 128, 128
-Bravura_0xE0D9
-	bounds: 1431, 3169, 128, 128
-Bravura_0xE0DA
-	bounds: 1561, 3299, 128, 128
-Bravura_0xE0DB
-	bounds: 911, 2519, 128, 128
-Bravura_0xE0DC
-	bounds: 1041, 2649, 128, 128
-Bravura_0xE0DD
-	bounds: 1171, 2779, 128, 128
-Bravura_0xE0DE
-	bounds: 1301, 2909, 128, 128
-Bravura_0xE0DF
-	bounds: 1431, 3039, 128, 128
-Bravura_0xE0E0
-	bounds: 1561, 3169, 128, 128
-Bravura_0xE0E1
-	bounds: 1691, 3299, 128, 128
-Bravura_0xE0E2
-	bounds: 911, 2389, 128, 128
-Bravura_0xE0E3
-	bounds: 1041, 2519, 128, 128
-Bravura_0xE0E4
-	bounds: 1171, 2649, 128, 128
-Bravura_0xE0E5
-	bounds: 1301, 2779, 128, 128
-Bravura_0xE0E6
-	bounds: 1431, 2909, 128, 128
-Bravura_0xE0E7
-	bounds: 1561, 3039, 128, 128
-Bravura_0xE0E8
-	bounds: 1691, 3169, 128, 128
-Bravura_0xE0E9
-	bounds: 1821, 3299, 128, 128
-Bravura_0xE0EA
-	bounds: 911, 2259, 128, 128
-Bravura_0xE0EB
-	bounds: 1041, 2389, 128, 128
-Bravura_0xE0EC
-	bounds: 1171, 2519, 128, 128
-Bravura_0xE0ED
-	bounds: 1301, 2649, 128, 128
-Bravura_0xE0EE
-	bounds: 1431, 2779, 128, 128
-Bravura_0xE0EF
-	bounds: 1561, 2909, 128, 128
-Bravura_0xE0F0
-	bounds: 1691, 3039, 128, 128
-Bravura_0xE0F1
-	bounds: 1821, 3169, 128, 128
-Bravura_0xE0F2
-	bounds: 1951, 3299, 128, 128
-Bravura_0xE0F3
-	bounds: 911, 2129, 128, 128
-Bravura_0xE0F4
-	bounds: 1041, 2259, 128, 128
-Bravura_0xE0F5
-	bounds: 1171, 2389, 128, 128
-Bravura_0xE0F6
-	bounds: 1301, 2519, 128, 128
-Bravura_0xE0F7
-	bounds: 1431, 2649, 128, 128
-Bravura_0xE0F8
-	bounds: 1561, 2779, 128, 128
-Bravura_0xE0F9
-	bounds: 1691, 2909, 128, 128
-Bravura_0xE0FA
-	bounds: 1821, 3039, 128, 128
-Bravura_0xE0FB
-	bounds: 1951, 3169, 128, 128
-Bravura_0xE0FC
-	bounds: 2081, 3299, 128, 128
-Bravura_0xE1A0
-	bounds: 911, 1999, 128, 128
-Bravura_0xE1A1
-	bounds: 1041, 2129, 128, 128
-Bravura_0xE1A2
-	bounds: 1171, 2259, 128, 128
-Bravura_0xE1A3
-	bounds: 1301, 2389, 128, 128
-Bravura_0xE1A4
-	bounds: 1431, 2519, 128, 128
-Bravura_0xE1A5
-	bounds: 1561, 2649, 128, 128
-Bravura_0xE1A6
-	bounds: 1691, 2779, 128, 128
-Bravura_0xE1A7
-	bounds: 1821, 2909, 128, 128
-Bravura_0xE1A8
-	bounds: 1951, 3039, 128, 128
-Bravura_0xE1A9
-	bounds: 2081, 3169, 128, 128
-Bravura_0xE1AA
-	bounds: 2211, 3299, 128, 128
-Bravura_0xE1AB
-	bounds: 911, 1869, 128, 128
-Bravura_0xE1AC
-	bounds: 1041, 1999, 128, 128
-Bravura_0xE1AD
-	bounds: 1171, 2129, 128, 128
-Bravura_0xE1AE
-	bounds: 1301, 2259, 128, 128
-Bravura_0xE1AF
-	bounds: 1431, 2389, 128, 128
-Bravura_0xE1B0
-	bounds: 1561, 2519, 128, 128
-Bravura_0xE1B1
-	bounds: 1691, 2649, 128, 128
-Bravura_0xE1B2
-	bounds: 1821, 2779, 128, 128
-Bravura_0xE1B3
-	bounds: 1951, 2909, 128, 128
-Bravura_0xE1B4
-	bounds: 2081, 3039, 128, 128
-Bravura_0xE1B5
-	bounds: 2211, 3169, 128, 128
-Bravura_0xE1B6
-	bounds: 2341, 3299, 128, 128
-Bravura_0xE1B7
-	bounds: 911, 1739, 128, 128
-Bravura_0xE1B8
-	bounds: 1041, 1869, 128, 128
-Bravura_0xE1B9
-	bounds: 1171, 1999, 128, 128
-Bravura_0xE1BA
-	bounds: 1301, 2129, 128, 128
-Bravura_0xE1BB
-	bounds: 1431, 2259, 128, 128
-Bravura_0xE1BC
-	bounds: 1561, 2389, 128, 128
-Bravura_0xE1BD
-	bounds: 1691, 2519, 128, 128
-Bravura_0xE1BE
-	bounds: 1821, 2649, 128, 128
-Bravura_0xE1BF
-	bounds: 1951, 2779, 128, 128
-Bravura_0xE1C0
-	bounds: 2081, 2909, 128, 128
-Bravura_0xE1C1
-	bounds: 2211, 3039, 128, 128
-Bravura_0xE1C2
-	bounds: 2341, 3169, 128, 128
-Bravura_0xE1C3
-	bounds: 2471, 3299, 128, 128
-Bravura_0xE1C4
-	bounds: 911, 1609, 128, 128
-Bravura_0xE1C5
-	bounds: 1041, 1739, 128, 128
-Bravura_0xE1C6
-	bounds: 1171, 1869, 128, 128
-Bravura_0xE1C7
-	bounds: 1301, 1999, 128, 128
-Bravura_0xE1C8
-	bounds: 1431, 2129, 128, 128
-Bravura_0xE1C9
-	bounds: 1561, 2259, 128, 128
-Bravura_0xE1CA
-	bounds: 1691, 2389, 128, 128
-Bravura_0xE1CB
-	bounds: 1821, 2519, 128, 128
-Bravura_0xE1D1
-	bounds: 1951, 2649, 128, 128
-Bravura_0xE1D4
-	bounds: 2081, 2779, 128, 128
-Bravura_0xE1D6
-	bounds: 2211, 2909, 128, 128
-Bravura_0xE1D8
-	bounds: 2341, 3039, 128, 128
-Bravura_0xE1DA
-	bounds: 2471, 3169, 128, 128
-Bravura_0xE1DC
-	bounds: 2601, 3299, 128, 128
-Bravura_0xE1DE
-	bounds: 911, 1479, 128, 128
-Bravura_0xE1E0
-	bounds: 1041, 1609, 128, 128
-Bravura_0xE1E1
-	bounds: 1171, 1739, 128, 128
-Bravura_0xE1E2
-	bounds: 1301, 1869, 128, 128
-Bravura_0xE1E3
-	bounds: 1431, 1999, 128, 128
-Bravura_0xE1E4
-	bounds: 1561, 2129, 128, 128
-Bravura_0xE1E5
-	bounds: 1691, 2259, 128, 128
-Bravura_0xE1E6
-	bounds: 1821, 2389, 128, 128
-Bravura_0xE1E7
-	bounds: 1951, 2519, 128, 128
-Bravura_0xE1F0
-	bounds: 2081, 2649, 128, 128
-Bravura_0xE1F1
-	bounds: 2211, 2779, 128, 128
-Bravura_0xE1F2
-	bounds: 2341, 2909, 128, 128
-Bravura_0xE1F3
-	bounds: 2471, 3039, 128, 128
-Bravura_0xE1F4
-	bounds: 2601, 3169, 128, 128
-Bravura_0xE1F5
-	bounds: 2731, 3299, 128, 128
-Bravura_0xE1F6
-	bounds: 911, 1349, 128, 128
-Bravura_0xE1F7
-	bounds: 1041, 1479, 128, 128
-Bravura_0xE1F8
-	bounds: 1171, 1609, 128, 128
-Bravura_0xE1F9
-	bounds: 1301, 1739, 128, 128
-Bravura_0xE1FA
-	bounds: 1431, 1869, 128, 128
-Bravura_0xE1FB
-	bounds: 1561, 1999, 128, 128
-Bravura_0xE1FC
-	bounds: 1691, 2129, 128, 128
-Bravura_0xE1FD
-	bounds: 1821, 2259, 128, 128
-Bravura_0xE1FE
-	bounds: 1951, 2389, 128, 128
-Bravura_0xE1FF
-	bounds: 2081, 2519, 128, 128
-Bravura_0xE2A0
-	bounds: 2211, 2649, 128, 128
-Bravura_0xE2A1
-	bounds: 2341, 2779, 128, 128
-Bravura_0xE2A2
-	bounds: 2471, 2909, 128, 128
-Bravura_0xE2A3
-	bounds: 2601, 3039, 128, 128
-Bravura_0xE2A4
-	bounds: 2731, 3169, 128, 128
-Bravura_0xE2A5
-	bounds: 2861, 3299, 128, 128
-Bravura_0xE2B0
-	bounds: 911, 1219, 128, 128
-Bravura_0xE2B1
-	bounds: 1041, 1349, 128, 128
-Bravura_0xE2B2
-	bounds: 1171, 1479, 128, 128
-Bravura_0xE2B3
-	bounds: 1301, 1609, 128, 128
-Bravura_0xE2B4
-	bounds: 1431, 1739, 128, 128
-Bravura_0xE2B5
-	bounds: 1561, 1869, 128, 128
-Bravura_0xE2B6
-	bounds: 1691, 1999, 128, 128
-Bravura_0xE2B7
-	bounds: 1821, 2129, 128, 128
-Bravura_0xE2C0
-	bounds: 1951, 2259, 128, 128
-Bravura_0xE2C1
-	bounds: 2081, 2389, 128, 128
-Bravura_0xE2C2
-	bounds: 2211, 2519, 128, 128
-Bravura_0xE2C3
-	bounds: 2341, 2649, 128, 128
-Bravura_0xE2C4
-	bounds: 2471, 2779, 128, 128
-Bravura_0xE2C5
-	bounds: 2601, 2909, 128, 128
-Bravura_0xE2C6
-	bounds: 2731, 3039, 128, 128
-Bravura_0xE2C7
-	bounds: 2861, 3169, 128, 128
-Bravura_0xE2C8
-	bounds: 2991, 3299, 128, 128
-Bravura_0xE2C9
-	bounds: 911, 1089, 128, 128
-Bravura_0xE2CA
-	bounds: 1041, 1219, 128, 128
-Bravura_0xE2CB
-	bounds: 1171, 1349, 128, 128
-Bravura_0xE2CC
-	bounds: 1301, 1479, 128, 128
-Bravura_0xE2CD
-	bounds: 1431, 1609, 128, 128
-Bravura_0xE2CE
-	bounds: 1561, 1739, 128, 128
-Bravura_0xE2CF
-	bounds: 1691, 1869, 128, 128
-Bravura_0xE2D0
-	bounds: 1821, 1999, 128, 128
-Bravura_0xE2D1
-	bounds: 1951, 2129, 128, 128
-Bravura_0xE2D2
-	bounds: 2081, 2259, 128, 128
-Bravura_0xE2D3
-	bounds: 2211, 2389, 128, 128
-Bravura_0xE2D4
-	bounds: 2341, 2519, 128, 128
-Bravura_0xE2D5
-	bounds: 2471, 2649, 128, 128
-Bravura_0xE2D6
-	bounds: 2601, 2779, 128, 128
-Bravura_0xE2D7
-	bounds: 2731, 2909, 128, 128
-Bravura_0xE2D8
-	bounds: 2861, 3039, 128, 128
-Bravura_0xE2D9
-	bounds: 2991, 3169, 128, 128
-Bravura_0xE2DA
-	bounds: 3121, 3299, 128, 128
-Bravura_0xE2DB
-	bounds: 911, 959, 128, 128
-Bravura_0xE2DC
-	bounds: 1041, 1089, 128, 128
-Bravura_0xE2DD
-	bounds: 1171, 1219, 128, 128
-Bravura_0xE2DE
-	bounds: 1301, 1349, 128, 128
-Bravura_0xE2DF
-	bounds: 1431, 1479, 128, 128
-Bravura_0xE2E0
-	bounds: 1561, 1609, 128, 128
-Bravura_0xE2E1
-	bounds: 1691, 1739, 128, 128
-Bravura_0xE2E2
-	bounds: 1821, 1869, 128, 128
-Bravura_0xE2E3
-	bounds: 1951, 1999, 128, 128
-Bravura_0xE2E4
-	bounds: 2081, 2129, 128, 128
-Bravura_0xE2E5
-	bounds: 2211, 2259, 128, 128
-Bravura_0xE2E6
-	bounds: 2341, 2389, 128, 128
-Bravura_0xE2E7
-	bounds: 2471, 2519, 128, 128
-Bravura_0xE2E8
-	bounds: 2601, 2649, 128, 128
-Bravura_0xE2E9
-	bounds: 2731, 2779, 128, 128
-Bravura_0xE2EA
-	bounds: 2861, 2909, 128, 128
-Bravura_0xE2EB
-	bounds: 2991, 3039, 128, 128
-Bravura_0xE2EC
-	bounds: 3121, 3169, 128, 128
-Bravura_0xE2ED
-	bounds: 3251, 3299, 128, 128
-Bravura_0xE2EE
-	bounds: 911, 829, 128, 128
-Bravura_0xE2EF
-	bounds: 1041, 959, 128, 128
-Bravura_0xE2F0
-	bounds: 1171, 1089, 128, 128
-Bravura_0xE2F1
-	bounds: 1301, 1219, 128, 128
-Bravura_0xE2F2
-	bounds: 1431, 1349, 128, 128
-Bravura_0xE2F3
-	bounds: 1561, 1479, 128, 128
-Bravura_0xE2F4
-	bounds: 1691, 1609, 128, 128
-Bravura_0xE2F5
-	bounds: 1821, 1739, 128, 128
-Bravura_0xE2F6
-	bounds: 1951, 1869, 128, 128
-Bravura_0xE2F7
-	bounds: 2081, 1999, 128, 128
-Bravura_0xE2F8
-	bounds: 2211, 2129, 128, 128
-Bravura_0xE2F9
-	bounds: 2341, 2259, 128, 128
-Bravura_0xE2FA
-	bounds: 2471, 2389, 128, 128
-Bravura_0xE2FB
-	bounds: 2601, 2519, 128, 128
-Bravura_0xE3A0
-	bounds: 2731, 2649, 128, 128
-Bravura_0xE3A1
-	bounds: 2861, 2779, 128, 128
-Bravura_0xE3A2
-	bounds: 2991, 2909, 128, 128
-Bravura_0xE3A3
-	bounds: 3121, 3039, 128, 128
-Bravura_0xE3A4
-	bounds: 3251, 3169, 128, 128
-Bravura_0xE3A5
-	bounds: 3381, 3299, 128, 128
-Bravura_0xE3A6
-	bounds: 911, 699, 128, 128
-Bravura_0xE3A7
-	bounds: 1041, 829, 128, 128
-Bravura_0xE3A8
-	bounds: 1171, 959, 128, 128
-Bravura_0xE3A9
-	bounds: 1301, 1089, 128, 128
-Bravura_0xE3AA
-	bounds: 1431, 1219, 128, 128
-Bravura_0xE3AB
-	bounds: 1561, 1349, 128, 128
-Bravura_0xE3AC
-	bounds: 1691, 1479, 128, 128
-Bravura_0xE3AD
-	bounds: 1821, 1609, 128, 128
-Bravura_0xE3B0
-	bounds: 1951, 1739, 128, 128
-Bravura_0xE3B1
-	bounds: 2081, 1869, 128, 128
-Bravura_0xE3B2
-	bounds: 2211, 1999, 128, 128
-Bravura_0xE3B3
-	bounds: 2341, 2129, 128, 128
-Bravura_0xE3B4
-	bounds: 2471, 2259, 128, 128
-Bravura_0xE3B5
-	bounds: 2601, 2389, 128, 128
-Bravura_0xE3B6
-	bounds: 2731, 2519, 128, 128
-Bravura_0xE3B7
-	bounds: 2861, 2649, 128, 128
-Bravura_0xE3B8
-	bounds: 2991, 2779, 128, 128
-Bravura_0xE3B9
-	bounds: 3121, 2909, 128, 128
-Bravura_0xE3BA
-	bounds: 3251, 3039, 128, 128
-Bravura_0xE3BB
-	bounds: 3381, 3169, 128, 128
-Bravura_0xE3BC
-	bounds: 3511, 3299, 128, 128
-Bravura_0xE3BD
-	bounds: 911, 569, 128, 128
-Bravura_0xE3BE
-	bounds: 1041, 699, 128, 128
-Bravura_0xE3BF
-	bounds: 1171, 829, 128, 128
-Bravura_0xE3C0
-	bounds: 1301, 959, 128, 128
-Bravura_0xE3C1
-	bounds: 1431, 1089, 128, 128
-Bravura_0xE3C2
-	bounds: 1561, 1219, 128, 128
-Bravura_0xE3C3
-	bounds: 1691, 1349, 128, 128
-Bravura_0xE3C4
-	bounds: 1821, 1479, 128, 128
-Bravura_0xE3C5
-	bounds: 1951, 1609, 128, 128
-Bravura_0xE3C6
-	bounds: 2081, 1739, 128, 128
-Bravura_0xE3C7
-	bounds: 2211, 1869, 128, 128
-Bravura_0xE3C8
-	bounds: 2341, 1999, 128, 128
-Bravura_0xE3C9
-	bounds: 2471, 2129, 128, 128
-Bravura_0xE3CA
-	bounds: 2601, 2259, 128, 128
-Bravura_0xE3CB
-	bounds: 2731, 2389, 128, 128
-Bravura_0xE3CC
-	bounds: 2861, 2519, 128, 128
-Bravura_0xE3CD
-	bounds: 2991, 2649, 128, 128
-Bravura_0xE3CE
-	bounds: 3121, 2779, 128, 128
-Bravura_0xE3CF
-	bounds: 3251, 2909, 128, 128
-Bravura_0xE3D0
-	bounds: 3381, 3039, 128, 128
-Bravura_0xE3D1
-	bounds: 3511, 3169, 128, 128
-Bravura_0xE3D2
-	bounds: 3641, 3299, 128, 128
-Bravura_0xE3D3
-	bounds: 911, 439, 128, 128
-Bravura_0xE3D4
-	bounds: 1041, 569, 128, 128
-Bravura_0xE3D5
-	bounds: 1171, 699, 128, 128
-Bravura_0xE3D6
-	bounds: 1301, 829, 128, 128
-Bravura_0xE3D7
-	bounds: 1431, 959, 128, 128
-Bravura_0xE3D8
-	bounds: 1561, 1089, 128, 128
-Bravura_0xE3D9
-	bounds: 1691, 1219, 128, 128
-Bravura_0xE3DA
-	bounds: 1821, 1349, 128, 128
-Bravura_0xE3DB
-	bounds: 1951, 1479, 128, 128
-Bravura_0xE3DC
-	bounds: 2081, 1609, 128, 128
-Bravura_0xE3DD
-	bounds: 2211, 1739, 128, 128
-Bravura_0xE3E0
-	bounds: 2341, 1869, 128, 128
-Bravura_0xE3E1
-	bounds: 2471, 1999, 128, 128
-Bravura_0xE3E2
-	bounds: 2601, 2129, 128, 128
-Bravura_0xE3E3
-	bounds: 2731, 2259, 128, 128
-Bravura_0xE3E4
-	bounds: 2861, 2389, 128, 128
-Bravura_0xE3E5
-	bounds: 2991, 2519, 128, 128
-Bravura_0xE3E6
-	bounds: 3121, 2649, 128, 128
-Bravura_0xE3E7
-	bounds: 3251, 2779, 128, 128
-Bravura_0xE3E8
-	bounds: 3381, 2909, 128, 128
-Bravura_0xE3E9
-	bounds: 3511, 3039, 128, 128
-Bravura_0xE3EA
-	bounds: 3641, 3169, 128, 128
-Bravura_0xE3EB
-	bounds: 3771, 3299, 128, 128
-Bravura_0xE3EC
-	bounds: 911, 309, 128, 128
-Bravura_0xE3ED
-	bounds: 1041, 439, 128, 128
-Bravura_0xE3EE
-	bounds: 1171, 569, 128, 128
-Bravura_0xE3EF
-	bounds: 1301, 699, 128, 128
-Bravura_0xE3F0
-	bounds: 1431, 829, 128, 128
-Bravura_0xE3F1
-	bounds: 1561, 959, 128, 128
-Bravura_0xE3F2
-	bounds: 1691, 1089, 128, 128
-Bravura_0xE3F3
-	bounds: 1821, 1219, 128, 128
-Bravura_0xE3F4
-	bounds: 1951, 1349, 128, 128
-Bravura_0xE3FC
-	bounds: 1951, 1349, 128, 128
-Bravura_0xE3F5
-	bounds: 2081, 1479, 128, 128
-Bravura_0xE3FD
-	bounds: 2081, 1479, 128, 128
-Bravura_0xE3F6
-	bounds: 2211, 1609, 128, 128
-Bravura_0xE3F7
-	bounds: 2341, 1739, 128, 128
-Bravura_0xE3F8
-	bounds: 2471, 1869, 128, 128
-Bravura_0xE3F9
-	bounds: 2601, 1999, 128, 128
-Bravura_0xE3FA
-	bounds: 2731, 2129, 128, 128
-Bravura_0xE3FB
-	bounds: 2861, 2259, 128, 128
-Bravura_0xE3FE
-	bounds: 2991, 2389, 128, 128
-Bravura_0xE3FF
-	bounds: 3121, 2519, 128, 128
-Bravura_0xE4A1
-	bounds: 3251, 2649, 128, 128
-Bravura_0xE4A2
-	bounds: 3381, 2779, 128, 128
-Bravura_0xE4A3
-	bounds: 3511, 2909, 128, 128
-Bravura_0xE4A5
-	bounds: 3641, 3039, 128, 128
-Bravura_0xE4A7
-	bounds: 3771, 3169, 128, 128
-Bravura_0xE4A8
-	bounds: 911, 179, 128, 128
-Bravura_0xE4A9
-	bounds: 1041, 309, 128, 128
-Bravura_0xE4AA
-	bounds: 1171, 439, 128, 128
-Bravura_0xE4AB
-	bounds: 1301, 569, 128, 128
-Bravura_0xE4AD
-	bounds: 1431, 699, 128, 128
-Bravura_0xE4AE
-	bounds: 1561, 829, 128, 128
-Bravura_0xE4AF
-	bounds: 1691, 959, 128, 128
-Bravura_0xE4B0
-	bounds: 1821, 1089, 128, 128
-Bravura_0xE4B1
-	bounds: 1951, 1219, 128, 128
-Bravura_0xE4B2
-	bounds: 2081, 1349, 128, 128
-Bravura_0xE4B3
-	bounds: 2211, 1479, 128, 128
-Bravura_0xE4B4
-	bounds: 2341, 1609, 128, 128
-Bravura_0xE4B5
-	bounds: 2471, 1739, 128, 128
-Bravura_0xE4B6
-	bounds: 2601, 1869, 128, 128
-Bravura_0xE4B7
-	bounds: 2731, 1999, 128, 128
-Bravura_0xE4B8
-	bounds: 2861, 2129, 128, 128
-Bravura_0xE4B9
-	bounds: 2991, 2259, 128, 128
-Bravura_0xE4BA
-	bounds: 3121, 2389, 128, 128
-Bravura_0xE4BB
-	bounds: 3251, 2519, 128, 128
-Bravura_0xE4BC
-	bounds: 3381, 2649, 128, 128
-Bravura_0xE4BD
-	bounds: 3511, 2779, 128, 128
-Bravura_0xE4C2
-	bounds: 3641, 2909, 128, 128
-Bravura_0xE4C3
-	bounds: 3771, 3039, 128, 128
-Bravura_0xE4C4
-	bounds: 911, 49, 128, 128
-Bravura_0xE4C5
-	bounds: 1041, 179, 128, 128
-Bravura_0xE4C6
-	bounds: 1171, 309, 128, 128
-Bravura_0xE4C7
-	bounds: 1301, 439, 128, 128
-Bravura_0xE4C8
-	bounds: 1431, 569, 128, 128
-Bravura_0xE4C9
-	bounds: 1561, 699, 128, 128
-Bravura_0xE4CA
-	bounds: 1691, 829, 128, 128
-Bravura_0xE4CB
-	bounds: 1821, 959, 128, 128
-Bravura_0xE4CC
-	bounds: 1951, 1089, 128, 128
-Bravura_0xE4CD
-	bounds: 2081, 1219, 128, 128
-Bravura_0xE4CF
-	bounds: 2211, 1349, 128, 128
-Bravura_0xE4D2
-	bounds: 2341, 1479, 128, 128
-Bravura_0xE4D3
-	bounds: 2471, 1609, 128, 128
-Bravura_0xE4D4
-	bounds: 2601, 1739, 128, 128
-Bravura_0xE4D5
-	bounds: 2731, 1869, 128, 128
-Bravura_0xE4D6
-	bounds: 2861, 1999, 128, 128
-Bravura_0xE4D7
-	bounds: 2991, 2129, 128, 128
-Bravura_0xE4E0
-	bounds: 3121, 2259, 128, 128
-Bravura_0xE4E1
-	bounds: 3251, 2389, 128, 128
-Bravura_0xE4EB
-	bounds: 3381, 2519, 128, 128
-Bravura_0xE4EC
-	bounds: 3511, 2649, 128, 128
-Bravura_0xE4ED
-	bounds: 3641, 2779, 128, 128
-Bravura_0xE4EF
-	bounds: 3771, 2909, 128, 128
-Bravura_0xE4F0
-	bounds: 1041, 49, 128, 128
-Bravura_0xE4F1
-	bounds: 1171, 179, 128, 128
-Bravura_0xE4F2
-	bounds: 1301, 309, 128, 128
-Bravura_0xE4F3
-	bounds: 1431, 439, 128, 128
-Bravura_0xE4F4
-	bounds: 1561, 569, 128, 128
-Bravura_0xE4F5
-	bounds: 1691, 699, 128, 128
-Bravura_0xE4F6
-	bounds: 1821, 829, 128, 128
-Bravura_0xE5A0
-	bounds: 1951, 959, 128, 128
-Bravura_0xE5A1
-	bounds: 2081, 1089, 128, 128
-Bravura_0xE5A2
-	bounds: 2211, 1219, 128, 128
-Bravura_0xE5A3
-	bounds: 2341, 1349, 128, 128
-Bravura_0xE5A4
-	bounds: 2471, 1479, 128, 128
-Bravura_0xE5A5
-	bounds: 2601, 1609, 128, 128
-Bravura_0xE5A6
-	bounds: 2731, 1739, 128, 128
-Bravura_0xE5A7
-	bounds: 2861, 1869, 128, 128
-Bravura_0xE5A8
-	bounds: 2991, 1999, 128, 128
-Bravura_0xE5B0
-	bounds: 3121, 2129, 128, 128
-Bravura_0xE5B1
-	bounds: 3251, 2259, 128, 128
-Bravura_0xE5B2
-	bounds: 3381, 2389, 128, 128
-Bravura_0xE5B3
-	bounds: 3511, 2519, 128, 128
-Bravura_0xE5B4
-	bounds: 3641, 2649, 128, 128
-Bravura_0xE5B5
-	bounds: 3771, 2779, 128, 128
-Bravura_0xE5B6
-	bounds: 1171, 49, 128, 128
-Bravura_0xE5B7
-	bounds: 1301, 179, 128, 128
-Bravura_0xE5B8
-	bounds: 1431, 309, 128, 128
-Bravura_0xE5B9
-	bounds: 1561, 439, 128, 128
-Bravura_0xE5BA
-	bounds: 1691, 569, 128, 128
-Bravura_0xE5BB
-	bounds: 1821, 699, 128, 128
-Bravura_0xE5BC
-	bounds: 1951, 829, 128, 128
-Bravura_0xE5BD
-	bounds: 2081, 959, 128, 128
-Bravura_0xE5BE
-	bounds: 2211, 1089, 128, 128
-Bravura_0xE5BF
-	bounds: 2341, 1219, 128, 128
-Bravura_0xE5C0
-	bounds: 2471, 1349, 128, 128
-Bravura_0xE5C1
-	bounds: 2601, 1479, 128, 128
-Bravura_0xE5C2
-	bounds: 2731, 1609, 128, 128
-Bravura_0xE5C3
-	bounds: 2861, 1739, 128, 128
-Bravura_0xE5C4
-	bounds: 2991, 1869, 128, 128
-Bravura_0xE5C5
-	bounds: 3121, 1999, 128, 128
-Bravura_0xE5C6
-	bounds: 3251, 2129, 128, 128
-Bravura_0xE5C7
-	bounds: 3381, 2259, 128, 128
-Bravura_0xE5C8
-	bounds: 3511, 2389, 128, 128
-Bravura_0xE5D1
-	bounds: 3641, 2519, 128, 128
-Bravura_0xE5D2
-	bounds: 3771, 2649, 128, 128
-Bravura_0xE5D3
-	bounds: 1301, 49, 128, 128
-Bravura_0xE5D5
-	bounds: 1431, 179, 128, 128
-Bravura_0xE5D6
-	bounds: 1561, 309, 128, 128
-Bravura_0xE5D8
-	bounds: 1691, 439, 128, 128
-Bravura_0xE5D9
-	bounds: 1821, 569, 128, 128
-Bravura_0xE5DA
-	bounds: 1951, 699, 128, 128
-Bravura_0xE5DB
-	bounds: 2081, 829, 128, 128
-Bravura_0xE5DC
-	bounds: 2211, 959, 128, 128
-Bravura_0xE5DD
-	bounds: 2341, 1089, 128, 128
-Bravura_0xE5DE
-	bounds: 2471, 1219, 128, 128
-Bravura_0xE5DF
-	bounds: 2601, 1349, 128, 128
-Bravura_0xE5E4
-	bounds: 2731, 1479, 128, 128
-Bravura_0xE5E5
-	bounds: 2861, 1609, 128, 128
-Bravura_0xE5E6
-	bounds: 2991, 1739, 128, 128
-Bravura_0xE5E7
-	bounds: 3121, 1869, 128, 128
-Bravura_0xE5F9
-	bounds: 3121, 1869, 128, 128
-Bravura_0xE5E8
-	bounds: 3251, 1999, 128, 128
-Bravura_0xE5E9
-	bounds: 3381, 2129, 128, 128
-Bravura_0xE5EA
-	bounds: 3511, 2259, 128, 128
-Bravura_0xE5EB
-	bounds: 3641, 2389, 128, 128
-Bravura_0xE5EC
-	bounds: 3771, 2519, 128, 128
-Bravura_0xE5ED
-	bounds: 1431, 49, 128, 128
-Bravura_0xE5EE
-	bounds: 1561, 179, 128, 128
-Bravura_0xE5EF
-	bounds: 1691, 309, 128, 128
-Bravura_0xE5F1
-	bounds: 1821, 439, 128, 128
-Bravura_0xE5F3
-	bounds: 1951, 569, 128, 128
-Bravura_0xE5F4
-	bounds: 2081, 699, 128, 128
-Bravura_0xE5F5
-	bounds: 2211, 829, 128, 128
-Bravura_0xE5F6
-	bounds: 2341, 959, 128, 128
-Bravura_0xE5F7
-	bounds: 2471, 1089, 128, 128
-Bravura_0xE5F8
-	bounds: 2601, 1219, 128, 128
-Bravura_0xE5FA
-	bounds: 2731, 1349, 128, 128
-Bravura_0xE5FB
-	bounds: 2861, 1479, 128, 128
-Bravura_0xE5FC
-	bounds: 2991, 1609, 128, 128
-Bravura_0xE5FD
-	bounds: 3121, 1739, 128, 128
-Bravura_0xE5FE
-	bounds: 3251, 1869, 128, 128
-Bravura_0xE5FF
-	bounds: 3381, 1999, 128, 128
-Bravura_0xE6A0
-	bounds: 3511, 2129, 128, 128
-Bravura_0xE6A1
-	bounds: 3641, 2259, 128, 128
-Bravura_0xE6A2
-	bounds: 3771, 2389, 128, 128
-Bravura_0xE6A3
-	bounds: 1561, 49, 128, 128
-Bravura_0xE6A4
-	bounds: 1691, 179, 128, 128
-Bravura_0xE6A5
-	bounds: 1821, 309, 128, 128
-Bravura_0xE6A6
-	bounds: 1951, 439, 128, 128
-Bravura_0xE6A7
-	bounds: 2081, 569, 128, 128
-Bravura_0xE6A8
-	bounds: 2211, 699, 128, 128
-Bravura_0xE6A9
-	bounds: 2341, 829, 128, 128
-Bravura_0xE6AA
-	bounds: 2471, 959, 128, 128
-Bravura_0xE6AB
-	bounds: 2601, 1089, 128, 128
-Bravura_0xE6AC
-	bounds: 2731, 1219, 128, 128
-Bravura_0xE6AD
-	bounds: 2861, 1349, 128, 128
-Bravura_0xE6AE
-	bounds: 2991, 1479, 128, 128
-Bravura_0xE6AF
-	bounds: 3121, 1609, 128, 128
-Bravura_0xE6B0
-	bounds: 3251, 1739, 128, 128
-Bravura_0xE6B1
-	bounds: 3381, 1869, 128, 128
-Bravura_0xE6B2
-	bounds: 3511, 1999, 128, 128
-Bravura_0xE6C0
-	bounds: 3641, 2129, 128, 128
-Bravura_0xE6C1
-	bounds: 3771, 2259, 128, 128
-Bravura_0xE6C2
-	bounds: 1691, 49, 128, 128
-Bravura_0xE6C3
-	bounds: 1821, 179, 128, 128
-Bravura_0xE6C4
-	bounds: 1951, 309, 128, 128
-Bravura_0xE6C5
-	bounds: 2081, 439, 128, 128
-Bravura_0xE6C6
-	bounds: 2211, 569, 128, 128
-Bravura_0xE6C7
-	bounds: 2341, 699, 128, 128
-Bravura_0xE6C8
-	bounds: 2471, 829, 128, 128
-Bravura_0xE6D0
-	bounds: 2601, 959, 128, 128
-Bravura_0xE6D1
-	bounds: 2731, 1089, 128, 128
-Bravura_0xE6D2
-	bounds: 2861, 1219, 128, 128
-Bravura_0xE6D3
-	bounds: 2991, 1349, 128, 128
-Bravura_0xE6D4
-	bounds: 3121, 1479, 128, 128
-Bravura_0xE6D5
-	bounds: 3251, 1609, 128, 128
-Bravura_0xE6D6
-	bounds: 3381, 1739, 128, 128
-Bravura_0xE6D7
-	bounds: 3511, 1869, 128, 128
-Bravura_0xE6D8
-	bounds: 3641, 1999, 128, 128
-Bravura_0xE6D9
-	bounds: 3771, 2129, 128, 128
-Bravura_0xE6DA
-	bounds: 1821, 49, 128, 128
-Bravura_0xE6DB
-	bounds: 1951, 179, 128, 128
-Bravura_0xE6DC
-	bounds: 2081, 309, 128, 128
-Bravura_0xE6DD
-	bounds: 2211, 439, 128, 128
-Bravura_0xE6DE
-	bounds: 2341, 569, 128, 128
-Bravura_0xE6DF
-	bounds: 2471, 699, 128, 128
-Bravura_0xE6E0
-	bounds: 2601, 829, 128, 128
-Bravura_0xE6E1
-	bounds: 2731, 959, 128, 128
-Bravura_0xE6E2
-	bounds: 2861, 1089, 128, 128
-Bravura_0xE6E3
-	bounds: 2991, 1219, 128, 128
-Bravura_0xE6E4
-	bounds: 3121, 1349, 128, 128
-Bravura_0xE6F0
-	bounds: 3251, 1479, 128, 128
-Bravura_0xE6F1
-	bounds: 3381, 1609, 128, 128
-Bravura_0xE6F2
-	bounds: 3511, 1739, 128, 128
-Bravura_0xE6F3
-	bounds: 3641, 1869, 128, 128
-Bravura_0xE6F4
-	bounds: 3771, 1999, 128, 128
-Bravura_0xE6F5
-	bounds: 1951, 49, 128, 128
-Bravura_0xE6F6
-	bounds: 2081, 179, 128, 128
-Bravura_0xE6F7
-	bounds: 2211, 309, 128, 128
-Bravura_0xE6F8
-	bounds: 2341, 439, 128, 128
-Bravura_0xE6F9
-	bounds: 2471, 569, 128, 128
-Bravura_0xE6FA
-	bounds: 2601, 699, 128, 128
-Bravura_0xE6FB
-	bounds: 2731, 829, 128, 128
-Bravura_0xE6FC
-	bounds: 2861, 959, 128, 128
-Bravura_0xE7A0
-	bounds: 2991, 1089, 128, 128
-Bravura_0xE7A1
-	bounds: 3121, 1219, 128, 128
-Bravura_0xE7A2
-	bounds: 3251, 1349, 128, 128
-Bravura_0xE7A3
-	bounds: 3381, 1479, 128, 128
-Bravura_0xE7A4
-	bounds: 3511, 1609, 128, 128
-Bravura_0xE7A5
-	bounds: 3641, 1739, 128, 128
-Bravura_0xE7A6
-	bounds: 3771, 1869, 128, 128
-Bravura_0xE7A7
-	bounds: 2081, 49, 128, 128
-Bravura_0xE7A8
-	bounds: 2211, 179, 128, 128
-Bravura_0xE7A9
-	bounds: 2341, 309, 128, 128
-Bravura_0xE7AA
-	bounds: 2471, 439, 128, 128
-Bravura_0xE7AB
-	bounds: 2601, 569, 128, 128
-Bravura_0xE7AC
-	bounds: 2731, 699, 128, 128
-Bravura_0xE7AD
-	bounds: 2861, 829, 128, 128
-Bravura_0xE7AE
-	bounds: 2991, 959, 128, 128
-Bravura_0xE7AF
-	bounds: 3121, 1089, 128, 128
-Bravura_0xE7B0
-	bounds: 3251, 1219, 128, 128
-Bravura_0xE7B1
-	bounds: 3381, 1349, 128, 128
-Bravura_0xE7B2
-	bounds: 3511, 1479, 128, 128
-Bravura_0xE7B3
-	bounds: 3641, 1609, 128, 128
-Bravura_0xE7B4
-	bounds: 3771, 1739, 128, 128
-Bravura_0xE7B5
-	bounds: 2211, 49, 128, 128
-Bravura_0xE7B6
-	bounds: 2341, 179, 128, 128
-Bravura_0xE7B7
-	bounds: 2471, 309, 128, 128
-Bravura_0xE7B8
-	bounds: 2601, 439, 128, 128
-Bravura_0xE7B9
-	bounds: 2731, 569, 128, 128
-Bravura_0xE7BA
-	bounds: 2861, 699, 128, 128
-Bravura_0xE7BB
-	bounds: 2991, 829, 128, 128
-Bravura_0xE7BC
-	bounds: 3121, 959, 128, 128
-Bravura_0xE7BD
-	bounds: 3251, 1089, 128, 128
-Bravura_0xE7BE
-	bounds: 3381, 1219, 128, 128
-Bravura_0xE7BF
-	bounds: 3511, 1349, 128, 128
-Bravura_0xE7C0
-	bounds: 3641, 1479, 128, 128
-Bravura_0xE7C1
-	bounds: 3771, 1609, 128, 128
-Bravura_0xE7C2
-	bounds: 2341, 49, 128, 128
-Bravura_0xE7C3
-	bounds: 2471, 179, 128, 128
-Bravura_0xE7C4
-	bounds: 2601, 309, 128, 128
-Bravura_0xE7C5
-	bounds: 2731, 439, 128, 128
-Bravura_0xE7C6
-	bounds: 2861, 569, 128, 128
-Bravura_0xE7C7
-	bounds: 2991, 699, 128, 128
-Bravura_0xE7C8
-	bounds: 3121, 829, 128, 128
-Bravura_0xE7C9
-	bounds: 3251, 959, 128, 128
-Bravura_0xE7CA
-	bounds: 3381, 1089, 128, 128
-Bravura_0xE7CB
-	bounds: 3511, 1219, 128, 128
-Bravura_0xE7CC
-	bounds: 3641, 1349, 128, 128
-Bravura_0xE7CD
-	bounds: 3771, 1479, 128, 128
-Bravura_0xE7CE
-	bounds: 2471, 49, 128, 128
-Bravura_0xE7CF
-	bounds: 2601, 179, 128, 128
-Bravura_0xE7D0
-	bounds: 2731, 309, 128, 128
-Bravura_0xE7D1
-	bounds: 2861, 439, 128, 128
-Bravura_0xE7D2
-	bounds: 2991, 569, 128, 128
-Bravura_0xE7D3
-	bounds: 3121, 699, 128, 128
-Bravura_0xE7D4
-	bounds: 3251, 829, 128, 128
-Bravura_0xE7D5
-	bounds: 3381, 959, 128, 128
-Bravura_0xE7D6
-	bounds: 3511, 1089, 128, 128
-Bravura_0xE7D7
-	bounds: 3641, 1219, 128, 128
-Bravura_0xE7D8
-	bounds: 3771, 1349, 128, 128
-Bravura_0xE7D9
-	bounds: 2601, 49, 128, 128
-Bravura_0xE7DA
-	bounds: 2731, 179, 128, 128
-Bravura_0xE7DB
-	bounds: 2861, 309, 128, 128
-Bravura_0xE7DC
-	bounds: 2991, 439, 128, 128
-Bravura_0xE7DD
-	bounds: 3121, 569, 128, 128
-Bravura_0xE7DE
-	bounds: 3251, 699, 128, 128
-Bravura_0xE7DF
-	bounds: 3381, 829, 128, 128
-Bravura_0xE7E0
-	bounds: 3511, 959, 128, 128
-Bravura_0xE7E1
-	bounds: 3641, 1089, 128, 128
-Bravura_0xE7E2
-	bounds: 3771, 1219, 128, 128
-Bravura_0xE7E3
-	bounds: 2731, 49, 128, 128
-Bravura_0xE7E4
-	bounds: 2861, 179, 128, 128
-Bravura_0xE7E5
-	bounds: 2991, 309, 128, 128
-Bravura_0xE7E6
-	bounds: 3121, 439, 128, 128
-Bravura_0xE7E7
-	bounds: 3251, 569, 128, 128
-Bravura_0xE7E8
-	bounds: 3381, 699, 128, 128
-Bravura_0xE7E9
-	bounds: 3511, 829, 128, 128
-Bravura_0xE7EA
-	bounds: 3641, 959, 128, 128
-Bravura_0xE7EB
-	bounds: 3771, 1089, 128, 128
-Bravura_0xE7EC
-	bounds: 2861, 49, 128, 128
-Bravura_0xE7ED
-	bounds: 2991, 179, 128, 128
-Bravura_0xE7EE
-	bounds: 3121, 309, 128, 128
-Bravura_0xE7EF
-	bounds: 3251, 439, 128, 128
-Bravura_0xE7F1
-	bounds: 3381, 569, 128, 128
-Bravura_0xE7F2
-	bounds: 3511, 699, 128, 128
-Bravura_0xE7F3
-	bounds: 3641, 829, 128, 128
-Bravura_0xE7F4
-	bounds: 3771, 959, 128, 128
-Bravura_0xE7F5
-	bounds: 2991, 49, 128, 128
-Bravura_0xE7F6
-	bounds: 3121, 179, 128, 128
-Bravura_0xE7F7
-	bounds: 3251, 309, 128, 128
-Bravura_0xE7F8
-	bounds: 3381, 439, 128, 128
-Bravura_0xE7F9
-	bounds: 3511, 569, 128, 128
-Bravura_0xE7FA
-	bounds: 3641, 699, 128, 128
-Bravura_0xE7FB
-	bounds: 3771, 829, 128, 128
-Bravura_0xE7FC
-	bounds: 3121, 49, 128, 128
-Bravura_0xE7FD
-	bounds: 3251, 179, 128, 128
-Bravura_0xE7FE
-	bounds: 3381, 309, 128, 128
-Bravura_0xE7FF
-	bounds: 3511, 439, 128, 128
-Bravura_0xE8A0
-	bounds: 3641, 569, 128, 128
-Bravura_0xE8A1
-	bounds: 3771, 699, 128, 128
-Bravura_0xE8A2
-	bounds: 3251, 49, 128, 128
-Bravura_0xE8A3
-	bounds: 3381, 179, 128, 128
-Bravura_0xE8A4
-	bounds: 3511, 309, 128, 128
-Bravura_0xE8A5
-	bounds: 3641, 439, 128, 128
-Bravura_0xE8A6
-	bounds: 3771, 569, 128, 128
-Bravura_0xE8A7
-	bounds: 3381, 49, 128, 128
-Bravura_0xE8A8
-	bounds: 3511, 179, 128, 128
-Bravura_0xE8A9
-	bounds: 3641, 309, 128, 128
-Bravura_0xE8AA
-	bounds: 3771, 439, 128, 128
-Bravura_0xE8AB
-	bounds: 3511, 49, 128, 128
-Bravura_0xE8AC
-	bounds: 3641, 179, 128, 128
-Bravura_0xE8AD
-	bounds: 3771, 309, 128, 128
-Bravura_0xE8AE
-	bounds: 3641, 49, 128, 128
-Bravura_0xE8AF
-	bounds: 3771, 179, 128, 128
-Bravura_0xE8B0
-	bounds: 3771, 49, 128, 128
-Bravura_0xE8B1
-	bounds: 3901, 3299, 128, 128
-Bravura_0xE8B2
-	bounds: 3901, 3169, 128, 128
-Bravura_0xE8B3
-	bounds: 3901, 3039, 128, 128
-Bravura_0xE8B4
-	bounds: 3901, 2909, 128, 128
-Bravura_0xE8B5
-	bounds: 3901, 2779, 128, 128
-Bravura_0xE8B6
-	bounds: 3901, 2649, 128, 128
-Bravura_0xE8B7
-	bounds: 3901, 2519, 128, 128
-Bravura_0xE8B8
-	bounds: 3901, 2389, 128, 128
-Bravura_0xE8B9
-	bounds: 3901, 2259, 128, 128
-Bravura_0xE8BA
-	bounds: 3901, 2129, 128, 128
-Bravura_0xE8BB
-	bounds: 3901, 1999, 128, 128
-Bravura_0xE8BC
-	bounds: 3901, 1869, 128, 128
-Bravura_0xE8BD
-	bounds: 3901, 1739, 128, 128
-Bravura_0xE8BE
-	bounds: 3901, 1609, 128, 128
-Bravura_0xE8BF
-	bounds: 3901, 1479, 128, 128
-Bravura_0xE8C0
-	bounds: 3901, 1349, 128, 128
-Bravura_0xE8C1
-	bounds: 3901, 1219, 128, 128
-Bravura_0xE8C2
-	bounds: 3901, 1089, 128, 128
-Bravura_0xE8C3
-	bounds: 3901, 959, 128, 128
-Bravura_0xE8C4
-	bounds: 3901, 829, 128, 128
-Bravura_0xE8C5
-	bounds: 3901, 699, 128, 128
-Bravura_0xE8C6
-	bounds: 3901, 569, 128, 128
-Bravura_0xE8C7
-	bounds: 3901, 439, 128, 128
-Bravura_0xE8C8
-	bounds: 3901, 309, 128, 128
-Bravura_0xE8C9
-	bounds: 3901, 179, 128, 128
-Bravura_0xE8CA
-	bounds: 3901, 49, 128, 128
+Bravura_0x1D1AB
+	bounds: 911, 1, 128, 128
+Bravura_0xE4D0
+	bounds: 911, 1, 128, 128
+Bravura_0x1D1AC
+	bounds: 1041, 1, 128, 128
+Bravura_0x1D1AD
+	bounds: 1171, 1, 128, 128
+Bravura_0x1D1AE
+	bounds: 1301, 1, 128, 128
+Bravura_0x1D1AF
+	bounds: 1431, 1, 128, 128
+Bravura_0xE7F0
+	bounds: 1431, 1, 128, 128
 clefs_and_ledgers
-	bounds: 1, 3381, 900, 696
+	bounds: 1, 1335, 900, 696
 
 pack2.png
-	size: 4096, 256
+	size: 2048, 2048
 	filter: Linear, Linear
+Bravura_0x1D1B0
+	bounds: 1, 1821, 128, 128
+Bravura_0x1D1B1
+	bounds: 1, 1691, 128, 128
+Bravura_0x1D1B2
+	bounds: 131, 1821, 128, 128
+Bravura_0x1D1B3
+	bounds: 1, 1561, 128, 128
+Bravura_0x1D1B4
+	bounds: 131, 1691, 128, 128
+Bravura_0x1D1B5
+	bounds: 261, 1821, 128, 128
+Bravura_0x1D1B6
+	bounds: 1, 1431, 128, 128
+Bravura_0x1D1B7
+	bounds: 131, 1561, 128, 128
+Bravura_0x1D1B8
+	bounds: 261, 1691, 128, 128
+Bravura_0x1D1B9
+	bounds: 391, 1821, 128, 128
+Bravura_0x1D1BA
+	bounds: 1, 1301, 128, 128
+Bravura_0x1D1BB
+	bounds: 131, 1431, 128, 128
+Bravura_0x1D1BC
+	bounds: 261, 1561, 128, 128
+Bravura_0x1D1BD
+	bounds: 391, 1691, 128, 128
+Bravura_0x1D1BE
+	bounds: 521, 1821, 128, 128
+Bravura_0x1D1C0
+	bounds: 521, 1821, 128, 128
+Bravura_0x1D1BF
+	bounds: 1, 1171, 128, 128
+Bravura_0x1D1C1
+	bounds: 131, 1301, 128, 128
+Bravura_0x1D1C2
+	bounds: 261, 1431, 128, 128
+Bravura_0x1D1C3
+	bounds: 391, 1561, 128, 128
+Bravura_0x1D1C4
+	bounds: 521, 1691, 128, 128
+Bravura_0x1D1C5
+	bounds: 521, 1691, 128, 128
+Bravura_0x1D1C6
+	bounds: 651, 1821, 128, 128
+Bravura_0x1D1C7
+	bounds: 1, 1041, 128, 128
+Bravura_0x1D1C8
+	bounds: 131, 1171, 128, 128
+Bravura_0x1D1C9
+	bounds: 261, 1301, 128, 128
+Bravura_0x1D1CA
+	bounds: 391, 1431, 128, 128
+Bravura_0x1D1CB
+	bounds: 521, 1561, 128, 128
+Bravura_0x1D1CC
+	bounds: 651, 1691, 128, 128
+Bravura_0x1D1CD
+	bounds: 781, 1821, 128, 128
+Bravura_0x1D1CE
+	bounds: 1, 911, 128, 128
+Bravura_0x1D1CF
+	bounds: 131, 1041, 128, 128
+Bravura_0x1D1D0
+	bounds: 261, 1171, 128, 128
+Bravura_0x1D1D1
+	bounds: 391, 1301, 128, 128
+Bravura_0x1D1D2
+	bounds: 521, 1431, 128, 128
+Bravura_0x1D1D3
+	bounds: 651, 1561, 128, 128
+Bravura_0x1D1D4
+	bounds: 781, 1691, 128, 128
+Bravura_0x1D1D5
+	bounds: 911, 1821, 128, 128
+Bravura_0x1D1D6
+	bounds: 1, 781, 128, 128
+Bravura_0x1D1D7
+	bounds: 131, 911, 128, 128
+Bravura_0x1D1D8
+	bounds: 261, 1041, 128, 128
+Bravura_0x1D1D9
+	bounds: 391, 1171, 128, 128
+Bravura_0x1D1DA
+	bounds: 521, 1301, 128, 128
+Bravura_0x1D1DB
+	bounds: 651, 1431, 128, 128
+Bravura_0x1D1DC
+	bounds: 781, 1561, 128, 128
+Bravura_0x1D1DD
+	bounds: 911, 1691, 128, 128
+Bravura_0x1D1DE
+	bounds: 1041, 1821, 128, 128
+Bravura_0x1D1DF
+	bounds: 1, 651, 128, 128
+Bravura_0x1D1E0
+	bounds: 131, 781, 128, 128
+Bravura_0x1D1E1
+	bounds: 261, 911, 128, 128
+Bravura_0x1D1E2
+	bounds: 391, 1041, 128, 128
+Bravura_0x1D1E3
+	bounds: 521, 1171, 128, 128
+Bravura_0x1D1E4
+	bounds: 651, 1301, 128, 128
+Bravura_0x1D1E5
+	bounds: 781, 1431, 128, 128
+Bravura_0x1D1E6
+	bounds: 911, 1561, 128, 128
+Bravura_0x1D1E7
+	bounds: 1041, 1691, 128, 128
+Bravura_0x1D1E8
+	bounds: 1171, 1821, 128, 128
+Bravura_0x215B
+	bounds: 1, 521, 128, 128
+Bravura_0x266B
+	bounds: 131, 651, 128, 128
+Bravura_0x266C
+	bounds: 261, 781, 128, 128
+Bravura_0x266D
+	bounds: 391, 911, 128, 128
+Bravura_0x266E
+	bounds: 521, 1041, 128, 128
+Bravura_0x266F
+	bounds: 651, 1171, 128, 128
+Bravura_0xE001
+	bounds: 781, 1301, 128, 128
+Bravura_0xE003
+	bounds: 911, 1431, 128, 128
+Bravura_0xE004
+	bounds: 1041, 1561, 128, 128
+Bravura_0xE005
+	bounds: 1171, 1691, 128, 128
+Bravura_0xE006
+	bounds: 1301, 1821, 128, 128
+Bravura_0xE007
+	bounds: 1, 391, 128, 128
+Bravura_0xE008
+	bounds: 131, 521, 128, 128
+Bravura_0xE009
+	bounds: 261, 651, 128, 128
+Bravura_0xE00A
+	bounds: 391, 781, 128, 128
+Bravura_0xE00B
+	bounds: 521, 911, 128, 128
+Bravura_0xE00C
+	bounds: 651, 1041, 128, 128
+Bravura_0xE00D
+	bounds: 781, 1171, 128, 128
+Bravura_0xE01A
+	bounds: 911, 1301, 128, 128
+Bravura_0xE01B
+	bounds: 1041, 1431, 128, 128
+Bravura_0xE01C
+	bounds: 1171, 1561, 128, 128
+Bravura_0xE01D
+	bounds: 1301, 1691, 128, 128
+Bravura_0xE01E
+	bounds: 1431, 1821, 128, 128
+Bravura_0xE01F
+	bounds: 1, 261, 128, 128
+Bravura_0xE04A
+	bounds: 131, 391, 128, 128
+Bravura_0xE04B
+	bounds: 261, 521, 128, 128
+Bravura_0xE04C
+	bounds: 391, 651, 128, 128
+Bravura_0xE04D
+	bounds: 521, 781, 128, 128
+Bravura_0xE05A
+	bounds: 651, 911, 128, 128
+Bravura_0xE05B
+	bounds: 781, 1041, 128, 128
+Bravura_0xE05D
+	bounds: 911, 1171, 128, 128
+Bravura_0xE05E
+	bounds: 1041, 1301, 128, 128
+Bravura_0xE05F
+	bounds: 1171, 1431, 128, 128
+Bravura_0xE06B
+	bounds: 1301, 1561, 128, 128
+Bravura_0xE06C
+	bounds: 1431, 1691, 128, 128
+Bravura_0xE06D
+	bounds: 1561, 1821, 128, 128
+Bravura_0xE06E
+	bounds: 1, 131, 128, 128
+Bravura_0xE06F
+	bounds: 131, 261, 128, 128
+Bravura_0xE07A
+	bounds: 261, 391, 128, 128
+Bravura_0xE07B
+	bounds: 391, 521, 128, 128
+Bravura_0xE07C
+	bounds: 521, 651, 128, 128
+Bravura_0xE07D
+	bounds: 651, 781, 128, 128
+Bravura_0xE07E
+	bounds: 781, 911, 128, 128
+Bravura_0xE08C
+	bounds: 911, 1041, 128, 128
+Bravura_0xE08D
+	bounds: 1041, 1171, 128, 128
+Bravura_0xE08E
+	bounds: 1171, 1301, 128, 128
+Bravura_0xE08F
+	bounds: 1301, 1431, 128, 128
+Bravura_0xE0A0
+	bounds: 1431, 1561, 128, 128
+Bravura_0xE0A1
+	bounds: 1561, 1691, 128, 128
+Bravura_0xE0A2
+	bounds: 1691, 1821, 128, 128
+Bravura_0xE0A3
+	bounds: 1, 1, 128, 128
+Bravura_0xE0A4
+	bounds: 131, 131, 128, 128
+Bravura_0xE0A6
+	bounds: 261, 261, 128, 128
+Bravura_0xE0A7
+	bounds: 391, 391, 128, 128
+Bravura_0xE0A8
+	bounds: 521, 521, 128, 128
+Bravura_0xE0A9
+	bounds: 651, 651, 128, 128
+Bravura_0xE0AB
+	bounds: 781, 781, 128, 128
+Bravura_0xE0AC
+	bounds: 911, 911, 128, 128
+Bravura_0xE0AD
+	bounds: 1041, 1041, 128, 128
+Bravura_0xE0AE
+	bounds: 1171, 1171, 128, 128
+Bravura_0xE0AF
+	bounds: 1301, 1301, 128, 128
+Bravura_0xE0B0
+	bounds: 1431, 1431, 128, 128
+Bravura_0xE0B1
+	bounds: 1561, 1561, 128, 128
+Bravura_0xE0B2
+	bounds: 1691, 1691, 128, 128
+Bravura_0xE0B3
+	bounds: 1821, 1821, 128, 128
+Bravura_0xE0B4
+	bounds: 131, 1, 128, 128
+Bravura_0xE0B5
+	bounds: 261, 131, 128, 128
+Bravura_0xE0B6
+	bounds: 391, 261, 128, 128
+Bravura_0xE0B7
+	bounds: 521, 391, 128, 128
+Bravura_0xE0B8
+	bounds: 651, 521, 128, 128
+Bravura_0xE0B9
+	bounds: 781, 651, 128, 128
+Bravura_0xE0BA
+	bounds: 911, 781, 128, 128
+Bravura_0xE0BB
+	bounds: 1041, 911, 128, 128
+Bravura_0xE0BC
+	bounds: 1171, 1041, 128, 128
+Bravura_0xE0BD
+	bounds: 1301, 1171, 128, 128
+Bravura_0xE0BE
+	bounds: 1431, 1301, 128, 128
+Bravura_0xE0BF
+	bounds: 1561, 1431, 128, 128
+Bravura_0xE0C0
+	bounds: 1691, 1561, 128, 128
+Bravura_0xE0C1
+	bounds: 1821, 1691, 128, 128
+Bravura_0xE0C2
+	bounds: 261, 1, 128, 128
+Bravura_0xE0C3
+	bounds: 391, 131, 128, 128
+Bravura_0xE0C4
+	bounds: 521, 261, 128, 128
+Bravura_0xE0C5
+	bounds: 651, 391, 128, 128
+Bravura_0xE0C6
+	bounds: 781, 521, 128, 128
+Bravura_0xE0C7
+	bounds: 911, 651, 128, 128
+Bravura_0xE0C8
+	bounds: 1041, 781, 128, 128
+Bravura_0xE0C9
+	bounds: 1171, 911, 128, 128
+Bravura_0xE0CA
+	bounds: 1301, 1041, 128, 128
+Bravura_0xE0CB
+	bounds: 1431, 1171, 128, 128
+Bravura_0xE0CC
+	bounds: 1561, 1301, 128, 128
+Bravura_0xE0CD
+	bounds: 1691, 1431, 128, 128
+Bravura_0xE0CF
+	bounds: 1821, 1561, 128, 128
+Bravura_0xE0D0
+	bounds: 391, 1, 128, 128
+Bravura_0xE0D1
+	bounds: 521, 131, 128, 128
+Bravura_0xE0D2
+	bounds: 651, 261, 128, 128
+Bravura_0xE0D3
+	bounds: 781, 391, 128, 128
+Bravura_0xE0D4
+	bounds: 911, 521, 128, 128
+Bravura_0xE0D5
+	bounds: 1041, 651, 128, 128
+Bravura_0xE0D6
+	bounds: 1171, 781, 128, 128
+Bravura_0xE0D7
+	bounds: 1301, 911, 128, 128
+Bravura_0xE0D8
+	bounds: 1431, 1041, 128, 128
+Bravura_0xE0D9
+	bounds: 1561, 1171, 128, 128
+Bravura_0xE0DA
+	bounds: 1691, 1301, 128, 128
+Bravura_0xE0DB
+	bounds: 1821, 1431, 128, 128
+Bravura_0xE0DC
+	bounds: 521, 1, 128, 128
+Bravura_0xE0DD
+	bounds: 651, 131, 128, 128
+Bravura_0xE0DE
+	bounds: 781, 261, 128, 128
+Bravura_0xE0DF
+	bounds: 911, 391, 128, 128
+Bravura_0xE0E0
+	bounds: 1041, 521, 128, 128
+Bravura_0xE0E1
+	bounds: 1171, 651, 128, 128
+Bravura_0xE0E2
+	bounds: 1301, 781, 128, 128
+Bravura_0xE0E3
+	bounds: 1431, 911, 128, 128
+Bravura_0xE0E4
+	bounds: 1561, 1041, 128, 128
+Bravura_0xE0E5
+	bounds: 1691, 1171, 128, 128
+Bravura_0xE0E6
+	bounds: 1821, 1301, 128, 128
+Bravura_0xE0E7
+	bounds: 651, 1, 128, 128
+Bravura_0xE0E8
+	bounds: 781, 131, 128, 128
+Bravura_0xE0E9
+	bounds: 911, 261, 128, 128
+Bravura_0xE0EA
+	bounds: 1041, 391, 128, 128
+Bravura_0xE0EB
+	bounds: 1171, 521, 128, 128
+Bravura_0xE0EC
+	bounds: 1301, 651, 128, 128
+Bravura_0xE0ED
+	bounds: 1431, 781, 128, 128
+Bravura_0xE0EE
+	bounds: 1561, 911, 128, 128
+Bravura_0xE0EF
+	bounds: 1691, 1041, 128, 128
+Bravura_0xE0F0
+	bounds: 1821, 1171, 128, 128
+Bravura_0xE0F1
+	bounds: 781, 1, 128, 128
+Bravura_0xE0F2
+	bounds: 911, 131, 128, 128
+Bravura_0xE0F3
+	bounds: 1041, 261, 128, 128
+Bravura_0xE0F4
+	bounds: 1171, 391, 128, 128
+Bravura_0xE0F5
+	bounds: 1301, 521, 128, 128
+Bravura_0xE0F6
+	bounds: 1431, 651, 128, 128
+Bravura_0xE0F7
+	bounds: 1561, 781, 128, 128
+Bravura_0xE0F8
+	bounds: 1691, 911, 128, 128
+Bravura_0xE0F9
+	bounds: 1821, 1041, 128, 128
+Bravura_0xE0FA
+	bounds: 911, 1, 128, 128
+Bravura_0xE0FB
+	bounds: 1041, 131, 128, 128
+Bravura_0xE0FC
+	bounds: 1171, 261, 128, 128
+Bravura_0xE1A0
+	bounds: 1301, 391, 128, 128
+Bravura_0xE1A1
+	bounds: 1431, 521, 128, 128
+Bravura_0xE1A2
+	bounds: 1561, 651, 128, 128
+Bravura_0xE1A3
+	bounds: 1691, 781, 128, 128
+Bravura_0xE1A4
+	bounds: 1821, 911, 128, 128
+Bravura_0xE1A5
+	bounds: 1041, 1, 128, 128
+Bravura_0xE1A6
+	bounds: 1171, 131, 128, 128
+Bravura_0xE1A7
+	bounds: 1301, 261, 128, 128
+Bravura_0xE1A8
+	bounds: 1431, 391, 128, 128
+Bravura_0xE1A9
+	bounds: 1561, 521, 128, 128
+Bravura_0xE1AA
+	bounds: 1691, 651, 128, 128
+Bravura_0xE1AB
+	bounds: 1821, 781, 128, 128
+Bravura_0xE1AC
+	bounds: 1171, 1, 128, 128
+Bravura_0xE1AD
+	bounds: 1301, 131, 128, 128
+Bravura_0xE1AE
+	bounds: 1431, 261, 128, 128
+Bravura_0xE1AF
+	bounds: 1561, 391, 128, 128
+Bravura_0xE1B0
+	bounds: 1691, 521, 128, 128
+Bravura_0xE1B1
+	bounds: 1821, 651, 128, 128
+Bravura_0xE1B2
+	bounds: 1301, 1, 128, 128
+Bravura_0xE1B3
+	bounds: 1431, 131, 128, 128
+Bravura_0xE1B4
+	bounds: 1561, 261, 128, 128
+Bravura_0xE1B5
+	bounds: 1691, 391, 128, 128
+Bravura_0xE1B6
+	bounds: 1821, 521, 128, 128
+Bravura_0xE1B7
+	bounds: 1431, 1, 128, 128
+Bravura_0xE1B8
+	bounds: 1561, 131, 128, 128
+Bravura_0xE1B9
+	bounds: 1691, 261, 128, 128
+Bravura_0xE1BA
+	bounds: 1821, 391, 128, 128
+Bravura_0xE1BB
+	bounds: 1561, 1, 128, 128
+Bravura_0xE1BC
+	bounds: 1691, 131, 128, 128
+Bravura_0xE1BD
+	bounds: 1821, 261, 128, 128
+Bravura_0xE1BE
+	bounds: 1691, 1, 128, 128
+Bravura_0xE1BF
+	bounds: 1821, 131, 128, 128
+Bravura_0xE1C0
+	bounds: 1821, 1, 128, 128
+
+pack3.png
+	size: 2048, 2048
+	filter: Linear, Linear
+Bravura_0xE1C1
+	bounds: 1, 1821, 128, 128
+Bravura_0xE1C2
+	bounds: 1, 1691, 128, 128
+Bravura_0xE1C3
+	bounds: 131, 1821, 128, 128
+Bravura_0xE1C4
+	bounds: 1, 1561, 128, 128
+Bravura_0xE1C5
+	bounds: 131, 1691, 128, 128
+Bravura_0xE1C6
+	bounds: 261, 1821, 128, 128
+Bravura_0xE1C7
+	bounds: 1, 1431, 128, 128
+Bravura_0xE1C8
+	bounds: 131, 1561, 128, 128
+Bravura_0xE1C9
+	bounds: 261, 1691, 128, 128
+Bravura_0xE1CA
+	bounds: 391, 1821, 128, 128
+Bravura_0xE1CB
+	bounds: 1, 1301, 128, 128
+Bravura_0xE1D1
+	bounds: 131, 1431, 128, 128
+Bravura_0xE1D4
+	bounds: 261, 1561, 128, 128
+Bravura_0xE1D6
+	bounds: 391, 1691, 128, 128
+Bravura_0xE1D8
+	bounds: 521, 1821, 128, 128
+Bravura_0xE1DA
+	bounds: 1, 1171, 128, 128
+Bravura_0xE1DC
+	bounds: 131, 1301, 128, 128
+Bravura_0xE1DE
+	bounds: 261, 1431, 128, 128
+Bravura_0xE1E0
+	bounds: 391, 1561, 128, 128
+Bravura_0xE1E1
+	bounds: 521, 1691, 128, 128
+Bravura_0xE1E2
+	bounds: 651, 1821, 128, 128
+Bravura_0xE1E3
+	bounds: 1, 1041, 128, 128
+Bravura_0xE1E4
+	bounds: 131, 1171, 128, 128
+Bravura_0xE1E5
+	bounds: 261, 1301, 128, 128
+Bravura_0xE1E6
+	bounds: 391, 1431, 128, 128
+Bravura_0xE1E7
+	bounds: 521, 1561, 128, 128
+Bravura_0xE1F0
+	bounds: 651, 1691, 128, 128
+Bravura_0xE1F1
+	bounds: 781, 1821, 128, 128
+Bravura_0xE1F2
+	bounds: 1, 911, 128, 128
+Bravura_0xE1F3
+	bounds: 131, 1041, 128, 128
+Bravura_0xE1F4
+	bounds: 261, 1171, 128, 128
+Bravura_0xE1F5
+	bounds: 391, 1301, 128, 128
+Bravura_0xE1F6
+	bounds: 521, 1431, 128, 128
+Bravura_0xE1F7
+	bounds: 651, 1561, 128, 128
+Bravura_0xE1F8
+	bounds: 781, 1691, 128, 128
+Bravura_0xE1F9
+	bounds: 911, 1821, 128, 128
+Bravura_0xE1FA
+	bounds: 1, 781, 128, 128
+Bravura_0xE1FB
+	bounds: 131, 911, 128, 128
+Bravura_0xE1FC
+	bounds: 261, 1041, 128, 128
+Bravura_0xE1FD
+	bounds: 391, 1171, 128, 128
+Bravura_0xE1FE
+	bounds: 521, 1301, 128, 128
+Bravura_0xE1FF
+	bounds: 651, 1431, 128, 128
+Bravura_0xE2A0
+	bounds: 781, 1561, 128, 128
+Bravura_0xE2A1
+	bounds: 911, 1691, 128, 128
+Bravura_0xE2A2
+	bounds: 1041, 1821, 128, 128
+Bravura_0xE2A3
+	bounds: 1, 651, 128, 128
+Bravura_0xE2A4
+	bounds: 131, 781, 128, 128
+Bravura_0xE2A5
+	bounds: 261, 911, 128, 128
+Bravura_0xE2B0
+	bounds: 391, 1041, 128, 128
+Bravura_0xE2B1
+	bounds: 521, 1171, 128, 128
+Bravura_0xE2B2
+	bounds: 651, 1301, 128, 128
+Bravura_0xE2B3
+	bounds: 781, 1431, 128, 128
+Bravura_0xE2B4
+	bounds: 911, 1561, 128, 128
+Bravura_0xE2B5
+	bounds: 1041, 1691, 128, 128
+Bravura_0xE2B6
+	bounds: 1171, 1821, 128, 128
+Bravura_0xE2B7
+	bounds: 1, 521, 128, 128
+Bravura_0xE2C0
+	bounds: 131, 651, 128, 128
+Bravura_0xE2C1
+	bounds: 261, 781, 128, 128
+Bravura_0xE2C2
+	bounds: 391, 911, 128, 128
+Bravura_0xE2C3
+	bounds: 521, 1041, 128, 128
+Bravura_0xE2C4
+	bounds: 651, 1171, 128, 128
+Bravura_0xE2C5
+	bounds: 781, 1301, 128, 128
+Bravura_0xE2C6
+	bounds: 911, 1431, 128, 128
+Bravura_0xE2C7
+	bounds: 1041, 1561, 128, 128
+Bravura_0xE2C8
+	bounds: 1171, 1691, 128, 128
+Bravura_0xE2C9
+	bounds: 1301, 1821, 128, 128
+Bravura_0xE2CA
+	bounds: 1, 391, 128, 128
+Bravura_0xE2CB
+	bounds: 131, 521, 128, 128
+Bravura_0xE2CC
+	bounds: 261, 651, 128, 128
+Bravura_0xE2CD
+	bounds: 391, 781, 128, 128
+Bravura_0xE2CE
+	bounds: 521, 911, 128, 128
+Bravura_0xE2CF
+	bounds: 651, 1041, 128, 128
+Bravura_0xE2D0
+	bounds: 781, 1171, 128, 128
+Bravura_0xE2D1
+	bounds: 911, 1301, 128, 128
+Bravura_0xE2D2
+	bounds: 1041, 1431, 128, 128
+Bravura_0xE2D3
+	bounds: 1171, 1561, 128, 128
+Bravura_0xE2D4
+	bounds: 1301, 1691, 128, 128
+Bravura_0xE2D5
+	bounds: 1431, 1821, 128, 128
+Bravura_0xE2D6
+	bounds: 1, 261, 128, 128
+Bravura_0xE2D7
+	bounds: 131, 391, 128, 128
+Bravura_0xE2D8
+	bounds: 261, 521, 128, 128
+Bravura_0xE2D9
+	bounds: 391, 651, 128, 128
+Bravura_0xE2DA
+	bounds: 521, 781, 128, 128
+Bravura_0xE2DB
+	bounds: 651, 911, 128, 128
+Bravura_0xE2DC
+	bounds: 781, 1041, 128, 128
+Bravura_0xE2DD
+	bounds: 911, 1171, 128, 128
+Bravura_0xE2DE
+	bounds: 1041, 1301, 128, 128
+Bravura_0xE2DF
+	bounds: 1171, 1431, 128, 128
+Bravura_0xE2E0
+	bounds: 1301, 1561, 128, 128
+Bravura_0xE2E1
+	bounds: 1431, 1691, 128, 128
+Bravura_0xE2E2
+	bounds: 1561, 1821, 128, 128
+Bravura_0xE2E3
+	bounds: 1, 131, 128, 128
+Bravura_0xE2E4
+	bounds: 131, 261, 128, 128
+Bravura_0xE2E5
+	bounds: 261, 391, 128, 128
+Bravura_0xE2E6
+	bounds: 391, 521, 128, 128
+Bravura_0xE2E7
+	bounds: 521, 651, 128, 128
+Bravura_0xE2E8
+	bounds: 651, 781, 128, 128
+Bravura_0xE2E9
+	bounds: 781, 911, 128, 128
+Bravura_0xE2EA
+	bounds: 911, 1041, 128, 128
+Bravura_0xE2EB
+	bounds: 1041, 1171, 128, 128
+Bravura_0xE2EC
+	bounds: 1171, 1301, 128, 128
+Bravura_0xE2ED
+	bounds: 1301, 1431, 128, 128
+Bravura_0xE2EE
+	bounds: 1431, 1561, 128, 128
+Bravura_0xE2EF
+	bounds: 1561, 1691, 128, 128
+Bravura_0xE2F0
+	bounds: 1691, 1821, 128, 128
+Bravura_0xE2F1
+	bounds: 1, 1, 128, 128
+Bravura_0xE2F2
+	bounds: 131, 131, 128, 128
+Bravura_0xE2F3
+	bounds: 261, 261, 128, 128
+Bravura_0xE2F4
+	bounds: 391, 391, 128, 128
+Bravura_0xE2F5
+	bounds: 521, 521, 128, 128
+Bravura_0xE2F6
+	bounds: 651, 651, 128, 128
+Bravura_0xE2F7
+	bounds: 781, 781, 128, 128
+Bravura_0xE2F8
+	bounds: 911, 911, 128, 128
+Bravura_0xE2F9
+	bounds: 1041, 1041, 128, 128
+Bravura_0xE2FA
+	bounds: 1171, 1171, 128, 128
+Bravura_0xE2FB
+	bounds: 1301, 1301, 128, 128
+Bravura_0xE3A0
+	bounds: 1431, 1431, 128, 128
+Bravura_0xE3A1
+	bounds: 1561, 1561, 128, 128
+Bravura_0xE3A2
+	bounds: 1691, 1691, 128, 128
+Bravura_0xE3A3
+	bounds: 1821, 1821, 128, 128
+Bravura_0xE3A4
+	bounds: 131, 1, 128, 128
+Bravura_0xE3A5
+	bounds: 261, 131, 128, 128
+Bravura_0xE3A6
+	bounds: 391, 261, 128, 128
+Bravura_0xE3A7
+	bounds: 521, 391, 128, 128
+Bravura_0xE3A8
+	bounds: 651, 521, 128, 128
+Bravura_0xE3A9
+	bounds: 781, 651, 128, 128
+Bravura_0xE3AA
+	bounds: 911, 781, 128, 128
+Bravura_0xE3AB
+	bounds: 1041, 911, 128, 128
+Bravura_0xE3AC
+	bounds: 1171, 1041, 128, 128
+Bravura_0xE3AD
+	bounds: 1301, 1171, 128, 128
+Bravura_0xE3B0
+	bounds: 1431, 1301, 128, 128
+Bravura_0xE3B1
+	bounds: 1561, 1431, 128, 128
+Bravura_0xE3B2
+	bounds: 1691, 1561, 128, 128
+Bravura_0xE3B3
+	bounds: 1821, 1691, 128, 128
+Bravura_0xE3B4
+	bounds: 261, 1, 128, 128
+Bravura_0xE3B5
+	bounds: 391, 131, 128, 128
+Bravura_0xE3B6
+	bounds: 521, 261, 128, 128
+Bravura_0xE3B7
+	bounds: 651, 391, 128, 128
+Bravura_0xE3B8
+	bounds: 781, 521, 128, 128
+Bravura_0xE3B9
+	bounds: 911, 651, 128, 128
+Bravura_0xE3BA
+	bounds: 1041, 781, 128, 128
+Bravura_0xE3BB
+	bounds: 1171, 911, 128, 128
+Bravura_0xE3BC
+	bounds: 1301, 1041, 128, 128
+Bravura_0xE3BD
+	bounds: 1431, 1171, 128, 128
+Bravura_0xE3BE
+	bounds: 1561, 1301, 128, 128
+Bravura_0xE3BF
+	bounds: 1691, 1431, 128, 128
+Bravura_0xE3C0
+	bounds: 1821, 1561, 128, 128
+Bravura_0xE3C1
+	bounds: 391, 1, 128, 128
+Bravura_0xE3C2
+	bounds: 521, 131, 128, 128
+Bravura_0xE3C3
+	bounds: 651, 261, 128, 128
+Bravura_0xE3C4
+	bounds: 781, 391, 128, 128
+Bravura_0xE3C5
+	bounds: 911, 521, 128, 128
+Bravura_0xE3C6
+	bounds: 1041, 651, 128, 128
+Bravura_0xE3C7
+	bounds: 1171, 781, 128, 128
+Bravura_0xE3C8
+	bounds: 1301, 911, 128, 128
+Bravura_0xE3C9
+	bounds: 1431, 1041, 128, 128
+Bravura_0xE3CA
+	bounds: 1561, 1171, 128, 128
+Bravura_0xE3CB
+	bounds: 1691, 1301, 128, 128
+Bravura_0xE3CC
+	bounds: 1821, 1431, 128, 128
+Bravura_0xE3CD
+	bounds: 521, 1, 128, 128
+Bravura_0xE3CE
+	bounds: 651, 131, 128, 128
+Bravura_0xE3CF
+	bounds: 781, 261, 128, 128
+Bravura_0xE3D0
+	bounds: 911, 391, 128, 128
+Bravura_0xE3D1
+	bounds: 1041, 521, 128, 128
+Bravura_0xE3D2
+	bounds: 1171, 651, 128, 128
+Bravura_0xE3D3
+	bounds: 1301, 781, 128, 128
+Bravura_0xE3D4
+	bounds: 1431, 911, 128, 128
+Bravura_0xE3D5
+	bounds: 1561, 1041, 128, 128
+Bravura_0xE3D6
+	bounds: 1691, 1171, 128, 128
+Bravura_0xE3D7
+	bounds: 1821, 1301, 128, 128
+Bravura_0xE3D8
+	bounds: 651, 1, 128, 128
+Bravura_0xE3D9
+	bounds: 781, 131, 128, 128
+Bravura_0xE3DA
+	bounds: 911, 261, 128, 128
+Bravura_0xE3DB
+	bounds: 1041, 391, 128, 128
+Bravura_0xE3DC
+	bounds: 1171, 521, 128, 128
+Bravura_0xE3DD
+	bounds: 1301, 651, 128, 128
+Bravura_0xE3E0
+	bounds: 1431, 781, 128, 128
+Bravura_0xE3E1
+	bounds: 1561, 911, 128, 128
+Bravura_0xE3E2
+	bounds: 1691, 1041, 128, 128
+Bravura_0xE3E3
+	bounds: 1821, 1171, 128, 128
+Bravura_0xE3E4
+	bounds: 781, 1, 128, 128
+Bravura_0xE3E5
+	bounds: 911, 131, 128, 128
+Bravura_0xE3E6
+	bounds: 1041, 261, 128, 128
+Bravura_0xE3E7
+	bounds: 1171, 391, 128, 128
+Bravura_0xE3E8
+	bounds: 1301, 521, 128, 128
+Bravura_0xE3E9
+	bounds: 1431, 651, 128, 128
+Bravura_0xE3EA
+	bounds: 1561, 781, 128, 128
+Bravura_0xE3EB
+	bounds: 1691, 911, 128, 128
+Bravura_0xE3EC
+	bounds: 1821, 1041, 128, 128
+Bravura_0xE3ED
+	bounds: 911, 1, 128, 128
+Bravura_0xE3EE
+	bounds: 1041, 131, 128, 128
+Bravura_0xE3EF
+	bounds: 1171, 261, 128, 128
+Bravura_0xE3F0
+	bounds: 1301, 391, 128, 128
+Bravura_0xE3F1
+	bounds: 1431, 521, 128, 128
+Bravura_0xE3F2
+	bounds: 1561, 651, 128, 128
+Bravura_0xE3F3
+	bounds: 1691, 781, 128, 128
+Bravura_0xE3F4
+	bounds: 1821, 911, 128, 128
+Bravura_0xE3FC
+	bounds: 1821, 911, 128, 128
+Bravura_0xE3F5
+	bounds: 1041, 1, 128, 128
+Bravura_0xE3FD
+	bounds: 1041, 1, 128, 128
+Bravura_0xE3F6
+	bounds: 1171, 131, 128, 128
+Bravura_0xE3F7
+	bounds: 1301, 261, 128, 128
+Bravura_0xE3F8
+	bounds: 1431, 391, 128, 128
+Bravura_0xE3F9
+	bounds: 1561, 521, 128, 128
+Bravura_0xE3FA
+	bounds: 1691, 651, 128, 128
+Bravura_0xE3FB
+	bounds: 1821, 781, 128, 128
+Bravura_0xE3FE
+	bounds: 1171, 1, 128, 128
+Bravura_0xE3FF
+	bounds: 1301, 131, 128, 128
+Bravura_0xE4A1
+	bounds: 1431, 261, 128, 128
+Bravura_0xE4A2
+	bounds: 1561, 391, 128, 128
+Bravura_0xE4A3
+	bounds: 1691, 521, 128, 128
+Bravura_0xE4A5
+	bounds: 1821, 651, 128, 128
+Bravura_0xE4A7
+	bounds: 1301, 1, 128, 128
+Bravura_0xE4A8
+	bounds: 1431, 131, 128, 128
+Bravura_0xE4A9
+	bounds: 1561, 261, 128, 128
+Bravura_0xE4AA
+	bounds: 1691, 391, 128, 128
+Bravura_0xE4AB
+	bounds: 1821, 521, 128, 128
+Bravura_0xE4AD
+	bounds: 1431, 1, 128, 128
+Bravura_0xE4AE
+	bounds: 1561, 131, 128, 128
+Bravura_0xE4AF
+	bounds: 1691, 261, 128, 128
+Bravura_0xE4B0
+	bounds: 1821, 391, 128, 128
+Bravura_0xE4B1
+	bounds: 1561, 1, 128, 128
+Bravura_0xE4B2
+	bounds: 1691, 131, 128, 128
+Bravura_0xE4B3
+	bounds: 1821, 261, 128, 128
+Bravura_0xE4B4
+	bounds: 1691, 1, 128, 128
+Bravura_0xE4B5
+	bounds: 1821, 131, 128, 128
+Bravura_0xE4B6
+	bounds: 1821, 1, 128, 128
+
+pack4.png
+	size: 2048, 2048
+	filter: Linear, Linear
+Bravura_0xE4B7
+	bounds: 1, 1821, 128, 128
+Bravura_0xE4B8
+	bounds: 1, 1691, 128, 128
+Bravura_0xE4B9
+	bounds: 131, 1821, 128, 128
+Bravura_0xE4BA
+	bounds: 1, 1561, 128, 128
+Bravura_0xE4BB
+	bounds: 131, 1691, 128, 128
+Bravura_0xE4BC
+	bounds: 261, 1821, 128, 128
+Bravura_0xE4BD
+	bounds: 1, 1431, 128, 128
+Bravura_0xE4C2
+	bounds: 131, 1561, 128, 128
+Bravura_0xE4C3
+	bounds: 261, 1691, 128, 128
+Bravura_0xE4C4
+	bounds: 391, 1821, 128, 128
+Bravura_0xE4C5
+	bounds: 1, 1301, 128, 128
+Bravura_0xE4C6
+	bounds: 131, 1431, 128, 128
+Bravura_0xE4C7
+	bounds: 261, 1561, 128, 128
+Bravura_0xE4C8
+	bounds: 391, 1691, 128, 128
+Bravura_0xE4C9
+	bounds: 521, 1821, 128, 128
+Bravura_0xE4CA
+	bounds: 1, 1171, 128, 128
+Bravura_0xE4CB
+	bounds: 131, 1301, 128, 128
+Bravura_0xE4CC
+	bounds: 261, 1431, 128, 128
+Bravura_0xE4CD
+	bounds: 391, 1561, 128, 128
+Bravura_0xE4CF
+	bounds: 521, 1691, 128, 128
+Bravura_0xE4D2
+	bounds: 651, 1821, 128, 128
+Bravura_0xE4D3
+	bounds: 1, 1041, 128, 128
+Bravura_0xE4D4
+	bounds: 131, 1171, 128, 128
+Bravura_0xE4D5
+	bounds: 261, 1301, 128, 128
+Bravura_0xE4D6
+	bounds: 391, 1431, 128, 128
+Bravura_0xE4D7
+	bounds: 521, 1561, 128, 128
+Bravura_0xE4E0
+	bounds: 651, 1691, 128, 128
+Bravura_0xE4E1
+	bounds: 781, 1821, 128, 128
+Bravura_0xE4EB
+	bounds: 1, 911, 128, 128
+Bravura_0xE4EC
+	bounds: 131, 1041, 128, 128
+Bravura_0xE4ED
+	bounds: 261, 1171, 128, 128
+Bravura_0xE4EF
+	bounds: 391, 1301, 128, 128
+Bravura_0xE4F0
+	bounds: 521, 1431, 128, 128
+Bravura_0xE4F1
+	bounds: 651, 1561, 128, 128
+Bravura_0xE4F2
+	bounds: 781, 1691, 128, 128
+Bravura_0xE4F3
+	bounds: 911, 1821, 128, 128
+Bravura_0xE4F4
+	bounds: 1, 781, 128, 128
+Bravura_0xE4F5
+	bounds: 131, 911, 128, 128
+Bravura_0xE4F6
+	bounds: 261, 1041, 128, 128
+Bravura_0xE5A0
+	bounds: 391, 1171, 128, 128
+Bravura_0xE5A1
+	bounds: 521, 1301, 128, 128
+Bravura_0xE5A2
+	bounds: 651, 1431, 128, 128
+Bravura_0xE5A3
+	bounds: 781, 1561, 128, 128
+Bravura_0xE5A4
+	bounds: 911, 1691, 128, 128
+Bravura_0xE5A5
+	bounds: 1041, 1821, 128, 128
+Bravura_0xE5A6
+	bounds: 1, 651, 128, 128
+Bravura_0xE5A7
+	bounds: 131, 781, 128, 128
+Bravura_0xE5A8
+	bounds: 261, 911, 128, 128
+Bravura_0xE5B0
+	bounds: 391, 1041, 128, 128
+Bravura_0xE5B1
+	bounds: 521, 1171, 128, 128
+Bravura_0xE5B2
+	bounds: 651, 1301, 128, 128
+Bravura_0xE5B3
+	bounds: 781, 1431, 128, 128
+Bravura_0xE5B4
+	bounds: 911, 1561, 128, 128
+Bravura_0xE5B5
+	bounds: 1041, 1691, 128, 128
+Bravura_0xE5B6
+	bounds: 1171, 1821, 128, 128
+Bravura_0xE5B7
+	bounds: 1, 521, 128, 128
+Bravura_0xE5B8
+	bounds: 131, 651, 128, 128
+Bravura_0xE5B9
+	bounds: 261, 781, 128, 128
+Bravura_0xE5BA
+	bounds: 391, 911, 128, 128
+Bravura_0xE5BB
+	bounds: 521, 1041, 128, 128
+Bravura_0xE5BC
+	bounds: 651, 1171, 128, 128
+Bravura_0xE5BD
+	bounds: 781, 1301, 128, 128
+Bravura_0xE5BE
+	bounds: 911, 1431, 128, 128
+Bravura_0xE5BF
+	bounds: 1041, 1561, 128, 128
+Bravura_0xE5C0
+	bounds: 1171, 1691, 128, 128
+Bravura_0xE5C1
+	bounds: 1301, 1821, 128, 128
+Bravura_0xE5C2
+	bounds: 1, 391, 128, 128
+Bravura_0xE5C3
+	bounds: 131, 521, 128, 128
+Bravura_0xE5C4
+	bounds: 261, 651, 128, 128
+Bravura_0xE5C5
+	bounds: 391, 781, 128, 128
+Bravura_0xE5C6
+	bounds: 521, 911, 128, 128
+Bravura_0xE5C7
+	bounds: 651, 1041, 128, 128
+Bravura_0xE5C8
+	bounds: 781, 1171, 128, 128
+Bravura_0xE5D1
+	bounds: 911, 1301, 128, 128
+Bravura_0xE5D2
+	bounds: 1041, 1431, 128, 128
+Bravura_0xE5D3
+	bounds: 1171, 1561, 128, 128
+Bravura_0xE5D5
+	bounds: 1301, 1691, 128, 128
+Bravura_0xE5D6
+	bounds: 1431, 1821, 128, 128
+Bravura_0xE5D8
+	bounds: 1, 261, 128, 128
+Bravura_0xE5D9
+	bounds: 131, 391, 128, 128
+Bravura_0xE5DA
+	bounds: 261, 521, 128, 128
+Bravura_0xE5DB
+	bounds: 391, 651, 128, 128
+Bravura_0xE5DC
+	bounds: 521, 781, 128, 128
+Bravura_0xE5DD
+	bounds: 651, 911, 128, 128
+Bravura_0xE5DE
+	bounds: 781, 1041, 128, 128
+Bravura_0xE5DF
+	bounds: 911, 1171, 128, 128
+Bravura_0xE5E4
+	bounds: 1041, 1301, 128, 128
+Bravura_0xE5E5
+	bounds: 1171, 1431, 128, 128
+Bravura_0xE5E6
+	bounds: 1301, 1561, 128, 128
+Bravura_0xE5E7
+	bounds: 1431, 1691, 128, 128
+Bravura_0xE5F9
+	bounds: 1431, 1691, 128, 128
+Bravura_0xE5E8
+	bounds: 1561, 1821, 128, 128
+Bravura_0xE5E9
+	bounds: 1, 131, 128, 128
+Bravura_0xE5EA
+	bounds: 131, 261, 128, 128
+Bravura_0xE5EB
+	bounds: 261, 391, 128, 128
+Bravura_0xE5EC
+	bounds: 391, 521, 128, 128
+Bravura_0xE5ED
+	bounds: 521, 651, 128, 128
+Bravura_0xE5EE
+	bounds: 651, 781, 128, 128
+Bravura_0xE5EF
+	bounds: 781, 911, 128, 128
+Bravura_0xE5F1
+	bounds: 911, 1041, 128, 128
+Bravura_0xE5F3
+	bounds: 1041, 1171, 128, 128
+Bravura_0xE5F4
+	bounds: 1171, 1301, 128, 128
+Bravura_0xE5F5
+	bounds: 1301, 1431, 128, 128
+Bravura_0xE5F6
+	bounds: 1431, 1561, 128, 128
+Bravura_0xE5F7
+	bounds: 1561, 1691, 128, 128
+Bravura_0xE5F8
+	bounds: 1691, 1821, 128, 128
+Bravura_0xE5FA
+	bounds: 1, 1, 128, 128
+Bravura_0xE5FB
+	bounds: 131, 131, 128, 128
+Bravura_0xE5FC
+	bounds: 261, 261, 128, 128
+Bravura_0xE5FD
+	bounds: 391, 391, 128, 128
+Bravura_0xE5FE
+	bounds: 521, 521, 128, 128
+Bravura_0xE5FF
+	bounds: 651, 651, 128, 128
+Bravura_0xE6A0
+	bounds: 781, 781, 128, 128
+Bravura_0xE6A1
+	bounds: 911, 911, 128, 128
+Bravura_0xE6A2
+	bounds: 1041, 1041, 128, 128
+Bravura_0xE6A3
+	bounds: 1171, 1171, 128, 128
+Bravura_0xE6A4
+	bounds: 1301, 1301, 128, 128
+Bravura_0xE6A5
+	bounds: 1431, 1431, 128, 128
+Bravura_0xE6A6
+	bounds: 1561, 1561, 128, 128
+Bravura_0xE6A7
+	bounds: 1691, 1691, 128, 128
+Bravura_0xE6A8
+	bounds: 1821, 1821, 128, 128
+Bravura_0xE6A9
+	bounds: 131, 1, 128, 128
+Bravura_0xE6AA
+	bounds: 261, 131, 128, 128
+Bravura_0xE6AB
+	bounds: 391, 261, 128, 128
+Bravura_0xE6AC
+	bounds: 521, 391, 128, 128
+Bravura_0xE6AD
+	bounds: 651, 521, 128, 128
+Bravura_0xE6AE
+	bounds: 781, 651, 128, 128
+Bravura_0xE6AF
+	bounds: 911, 781, 128, 128
+Bravura_0xE6B0
+	bounds: 1041, 911, 128, 128
+Bravura_0xE6B1
+	bounds: 1171, 1041, 128, 128
+Bravura_0xE6B2
+	bounds: 1301, 1171, 128, 128
+Bravura_0xE6C0
+	bounds: 1431, 1301, 128, 128
+Bravura_0xE6C1
+	bounds: 1561, 1431, 128, 128
+Bravura_0xE6C2
+	bounds: 1691, 1561, 128, 128
+Bravura_0xE6C3
+	bounds: 1821, 1691, 128, 128
+Bravura_0xE6C4
+	bounds: 261, 1, 128, 128
+Bravura_0xE6C5
+	bounds: 391, 131, 128, 128
+Bravura_0xE6C6
+	bounds: 521, 261, 128, 128
+Bravura_0xE6C7
+	bounds: 651, 391, 128, 128
+Bravura_0xE6C8
+	bounds: 781, 521, 128, 128
+Bravura_0xE6D0
+	bounds: 911, 651, 128, 128
+Bravura_0xE6D1
+	bounds: 1041, 781, 128, 128
+Bravura_0xE6D2
+	bounds: 1171, 911, 128, 128
+Bravura_0xE6D3
+	bounds: 1301, 1041, 128, 128
+Bravura_0xE6D4
+	bounds: 1431, 1171, 128, 128
+Bravura_0xE6D5
+	bounds: 1561, 1301, 128, 128
+Bravura_0xE6D6
+	bounds: 1691, 1431, 128, 128
+Bravura_0xE6D7
+	bounds: 1821, 1561, 128, 128
+Bravura_0xE6D8
+	bounds: 391, 1, 128, 128
+Bravura_0xE6D9
+	bounds: 521, 131, 128, 128
+Bravura_0xE6DA
+	bounds: 651, 261, 128, 128
+Bravura_0xE6DB
+	bounds: 781, 391, 128, 128
+Bravura_0xE6DC
+	bounds: 911, 521, 128, 128
+Bravura_0xE6DD
+	bounds: 1041, 651, 128, 128
+Bravura_0xE6DE
+	bounds: 1171, 781, 128, 128
+Bravura_0xE6DF
+	bounds: 1301, 911, 128, 128
+Bravura_0xE6E0
+	bounds: 1431, 1041, 128, 128
+Bravura_0xE6E1
+	bounds: 1561, 1171, 128, 128
+Bravura_0xE6E2
+	bounds: 1691, 1301, 128, 128
+Bravura_0xE6E3
+	bounds: 1821, 1431, 128, 128
+Bravura_0xE6E4
+	bounds: 521, 1, 128, 128
+Bravura_0xE6F0
+	bounds: 651, 131, 128, 128
+Bravura_0xE6F1
+	bounds: 781, 261, 128, 128
+Bravura_0xE6F2
+	bounds: 911, 391, 128, 128
+Bravura_0xE6F3
+	bounds: 1041, 521, 128, 128
+Bravura_0xE6F4
+	bounds: 1171, 651, 128, 128
+Bravura_0xE6F5
+	bounds: 1301, 781, 128, 128
+Bravura_0xE6F6
+	bounds: 1431, 911, 128, 128
+Bravura_0xE6F7
+	bounds: 1561, 1041, 128, 128
+Bravura_0xE6F8
+	bounds: 1691, 1171, 128, 128
+Bravura_0xE6F9
+	bounds: 1821, 1301, 128, 128
+Bravura_0xE6FA
+	bounds: 651, 1, 128, 128
+Bravura_0xE6FB
+	bounds: 781, 131, 128, 128
+Bravura_0xE6FC
+	bounds: 911, 261, 128, 128
+Bravura_0xE7A0
+	bounds: 1041, 391, 128, 128
+Bravura_0xE7A1
+	bounds: 1171, 521, 128, 128
+Bravura_0xE7A2
+	bounds: 1301, 651, 128, 128
+Bravura_0xE7A3
+	bounds: 1431, 781, 128, 128
+Bravura_0xE7A4
+	bounds: 1561, 911, 128, 128
+Bravura_0xE7A5
+	bounds: 1691, 1041, 128, 128
+Bravura_0xE7A6
+	bounds: 1821, 1171, 128, 128
+Bravura_0xE7A7
+	bounds: 781, 1, 128, 128
+Bravura_0xE7A8
+	bounds: 911, 131, 128, 128
+Bravura_0xE7A9
+	bounds: 1041, 261, 128, 128
+Bravura_0xE7AA
+	bounds: 1171, 391, 128, 128
+Bravura_0xE7AB
+	bounds: 1301, 521, 128, 128
+Bravura_0xE7AC
+	bounds: 1431, 651, 128, 128
+Bravura_0xE7AD
+	bounds: 1561, 781, 128, 128
+Bravura_0xE7AE
+	bounds: 1691, 911, 128, 128
+Bravura_0xE7AF
+	bounds: 1821, 1041, 128, 128
+Bravura_0xE7B0
+	bounds: 911, 1, 128, 128
+Bravura_0xE7B1
+	bounds: 1041, 131, 128, 128
+Bravura_0xE7B2
+	bounds: 1171, 261, 128, 128
+Bravura_0xE7B3
+	bounds: 1301, 391, 128, 128
+Bravura_0xE7B4
+	bounds: 1431, 521, 128, 128
+Bravura_0xE7B5
+	bounds: 1561, 651, 128, 128
+Bravura_0xE7B6
+	bounds: 1691, 781, 128, 128
+Bravura_0xE7B7
+	bounds: 1821, 911, 128, 128
+Bravura_0xE7B8
+	bounds: 1041, 1, 128, 128
+Bravura_0xE7B9
+	bounds: 1171, 131, 128, 128
+Bravura_0xE7BA
+	bounds: 1301, 261, 128, 128
+Bravura_0xE7BB
+	bounds: 1431, 391, 128, 128
+Bravura_0xE7BC
+	bounds: 1561, 521, 128, 128
+Bravura_0xE7BD
+	bounds: 1691, 651, 128, 128
+Bravura_0xE7BE
+	bounds: 1821, 781, 128, 128
+Bravura_0xE7BF
+	bounds: 1171, 1, 128, 128
+Bravura_0xE7C0
+	bounds: 1301, 131, 128, 128
+Bravura_0xE7C1
+	bounds: 1431, 261, 128, 128
+Bravura_0xE7C2
+	bounds: 1561, 391, 128, 128
+Bravura_0xE7C3
+	bounds: 1691, 521, 128, 128
+Bravura_0xE7C4
+	bounds: 1821, 651, 128, 128
+Bravura_0xE7C5
+	bounds: 1301, 1, 128, 128
+Bravura_0xE7C6
+	bounds: 1431, 131, 128, 128
+Bravura_0xE7C7
+	bounds: 1561, 261, 128, 128
+Bravura_0xE7C8
+	bounds: 1691, 391, 128, 128
+Bravura_0xE7C9
+	bounds: 1821, 521, 128, 128
+Bravura_0xE7CA
+	bounds: 1431, 1, 128, 128
+Bravura_0xE7CB
+	bounds: 1561, 131, 128, 128
+Bravura_0xE7CC
+	bounds: 1691, 261, 128, 128
+Bravura_0xE7CD
+	bounds: 1821, 391, 128, 128
+Bravura_0xE7CE
+	bounds: 1561, 1, 128, 128
+Bravura_0xE7CF
+	bounds: 1691, 131, 128, 128
+Bravura_0xE7D0
+	bounds: 1821, 261, 128, 128
+Bravura_0xE7D1
+	bounds: 1691, 1, 128, 128
+Bravura_0xE7D2
+	bounds: 1821, 131, 128, 128
+Bravura_0xE7D3
+	bounds: 1821, 1, 128, 128
+
+pack5.png
+	size: 2048, 2048
+	filter: Linear, Linear
+Bravura_0xE7D4
+	bounds: 1, 1821, 128, 128
+Bravura_0xE7D5
+	bounds: 1, 1691, 128, 128
+Bravura_0xE7D6
+	bounds: 131, 1821, 128, 128
+Bravura_0xE7D7
+	bounds: 1, 1561, 128, 128
+Bravura_0xE7D8
+	bounds: 131, 1691, 128, 128
+Bravura_0xE7D9
+	bounds: 261, 1821, 128, 128
+Bravura_0xE7DA
+	bounds: 1, 1431, 128, 128
+Bravura_0xE7DB
+	bounds: 131, 1561, 128, 128
+Bravura_0xE7DC
+	bounds: 261, 1691, 128, 128
+Bravura_0xE7DD
+	bounds: 391, 1821, 128, 128
+Bravura_0xE7DE
+	bounds: 1, 1301, 128, 128
+Bravura_0xE7DF
+	bounds: 131, 1431, 128, 128
+Bravura_0xE7E0
+	bounds: 261, 1561, 128, 128
+Bravura_0xE7E1
+	bounds: 391, 1691, 128, 128
+Bravura_0xE7E2
+	bounds: 521, 1821, 128, 128
+Bravura_0xE7E3
+	bounds: 1, 1171, 128, 128
+Bravura_0xE7E4
+	bounds: 131, 1301, 128, 128
+Bravura_0xE7E5
+	bounds: 261, 1431, 128, 128
+Bravura_0xE7E6
+	bounds: 391, 1561, 128, 128
+Bravura_0xE7E7
+	bounds: 521, 1691, 128, 128
+Bravura_0xE7E8
+	bounds: 651, 1821, 128, 128
+Bravura_0xE7E9
+	bounds: 1, 1041, 128, 128
+Bravura_0xE7EA
+	bounds: 131, 1171, 128, 128
+Bravura_0xE7EB
+	bounds: 261, 1301, 128, 128
+Bravura_0xE7EC
+	bounds: 391, 1431, 128, 128
+Bravura_0xE7ED
+	bounds: 521, 1561, 128, 128
+Bravura_0xE7EE
+	bounds: 651, 1691, 128, 128
+Bravura_0xE7EF
+	bounds: 781, 1821, 128, 128
+Bravura_0xE7F1
+	bounds: 1, 911, 128, 128
+Bravura_0xE7F2
+	bounds: 131, 1041, 128, 128
+Bravura_0xE7F3
+	bounds: 261, 1171, 128, 128
+Bravura_0xE7F4
+	bounds: 391, 1301, 128, 128
+Bravura_0xE7F5
+	bounds: 521, 1431, 128, 128
+Bravura_0xE7F6
+	bounds: 651, 1561, 128, 128
+Bravura_0xE7F7
+	bounds: 781, 1691, 128, 128
+Bravura_0xE7F8
+	bounds: 911, 1821, 128, 128
+Bravura_0xE7F9
+	bounds: 1, 781, 128, 128
+Bravura_0xE7FA
+	bounds: 131, 911, 128, 128
+Bravura_0xE7FB
+	bounds: 261, 1041, 128, 128
+Bravura_0xE7FC
+	bounds: 391, 1171, 128, 128
+Bravura_0xE7FD
+	bounds: 521, 1301, 128, 128
+Bravura_0xE7FE
+	bounds: 651, 1431, 128, 128
+Bravura_0xE7FF
+	bounds: 781, 1561, 128, 128
+Bravura_0xE8A0
+	bounds: 911, 1691, 128, 128
+Bravura_0xE8A1
+	bounds: 1041, 1821, 128, 128
+Bravura_0xE8A2
+	bounds: 1, 651, 128, 128
+Bravura_0xE8A3
+	bounds: 131, 781, 128, 128
+Bravura_0xE8A4
+	bounds: 261, 911, 128, 128
+Bravura_0xE8A5
+	bounds: 391, 1041, 128, 128
+Bravura_0xE8A6
+	bounds: 521, 1171, 128, 128
+Bravura_0xE8A7
+	bounds: 651, 1301, 128, 128
+Bravura_0xE8A8
+	bounds: 781, 1431, 128, 128
+Bravura_0xE8A9
+	bounds: 911, 1561, 128, 128
+Bravura_0xE8AA
+	bounds: 1041, 1691, 128, 128
+Bravura_0xE8AB
+	bounds: 1171, 1821, 128, 128
+Bravura_0xE8AC
+	bounds: 1, 521, 128, 128
+Bravura_0xE8AD
+	bounds: 131, 651, 128, 128
+Bravura_0xE8AE
+	bounds: 261, 781, 128, 128
+Bravura_0xE8AF
+	bounds: 391, 911, 128, 128
+Bravura_0xE8B0
+	bounds: 521, 1041, 128, 128
+Bravura_0xE8B1
+	bounds: 651, 1171, 128, 128
+Bravura_0xE8B2
+	bounds: 781, 1301, 128, 128
+Bravura_0xE8B3
+	bounds: 911, 1431, 128, 128
+Bravura_0xE8B4
+	bounds: 1041, 1561, 128, 128
+Bravura_0xE8B5
+	bounds: 1171, 1691, 128, 128
+Bravura_0xE8B6
+	bounds: 1301, 1821, 128, 128
+Bravura_0xE8B7
+	bounds: 1, 391, 128, 128
+Bravura_0xE8B8
+	bounds: 131, 521, 128, 128
+Bravura_0xE8B9
+	bounds: 261, 651, 128, 128
+Bravura_0xE8BA
+	bounds: 391, 781, 128, 128
+Bravura_0xE8BB
+	bounds: 521, 911, 128, 128
+Bravura_0xE8BC
+	bounds: 651, 1041, 128, 128
+Bravura_0xE8BD
+	bounds: 781, 1171, 128, 128
+Bravura_0xE8BE
+	bounds: 911, 1301, 128, 128
+Bravura_0xE8BF
+	bounds: 1041, 1431, 128, 128
+Bravura_0xE8C0
+	bounds: 1171, 1561, 128, 128
+Bravura_0xE8C1
+	bounds: 1301, 1691, 128, 128
+Bravura_0xE8C2
+	bounds: 1431, 1821, 128, 128
+Bravura_0xE8C3
+	bounds: 1, 261, 128, 128
+Bravura_0xE8C4
+	bounds: 131, 391, 128, 128
+Bravura_0xE8C5
+	bounds: 261, 521, 128, 128
+Bravura_0xE8C6
+	bounds: 391, 651, 128, 128
+Bravura_0xE8C7
+	bounds: 521, 781, 128, 128
+Bravura_0xE8C8
+	bounds: 651, 911, 128, 128
+Bravura_0xE8C9
+	bounds: 781, 1041, 128, 128
+Bravura_0xE8CA
+	bounds: 911, 1171, 128, 128
 Bravura_0xE8CB
-	bounds: 1, 4, 128, 128
+	bounds: 1041, 1301, 128, 128
 Bravura_0xE8CC
-	bounds: 131, 4, 128, 128
+	bounds: 1171, 1431, 128, 128
 Bravura_0xE8CD
-	bounds: 261, 4, 128, 128
+	bounds: 1301, 1561, 128, 128
 Bravura_0xE8CE
-	bounds: 391, 4, 128, 128
+	bounds: 1431, 1691, 128, 128
 Bravura_0xE8CF
-	bounds: 521, 4, 128, 128
+	bounds: 1561, 1821, 128, 128
 Bravura_0xE8D0
-	bounds: 651, 4, 128, 128
+	bounds: 1, 131, 128, 128
 Bravura_0xE8D1
-	bounds: 781, 4, 128, 128
+	bounds: 131, 261, 128, 128
 Bravura_0xE8D2
-	bounds: 911, 4, 128, 128
+	bounds: 261, 391, 128, 128
 Bravura_0xE8D3
-	bounds: 1041, 4, 128, 128
+	bounds: 391, 521, 128, 128
 Bravura_0xE8D4
-	bounds: 1171, 4, 128, 128
+	bounds: 521, 651, 128, 128
 Bravura_0xE8D5
-	bounds: 1301, 4, 128, 128
+	bounds: 651, 781, 128, 128
 Bravura_0xE8D6
-	bounds: 1431, 4, 128, 128
+	bounds: 781, 911, 128, 128
 Bravura_0xE8F0
-	bounds: 1561, 4, 128, 128
+	bounds: 911, 1041, 128, 128
 Bravura_0xE8F1
-	bounds: 1691, 4, 128, 128
+	bounds: 1041, 1171, 128, 128
 Bravura_0xE8F2
-	bounds: 1821, 4, 128, 128
+	bounds: 1171, 1301, 128, 128
 Bravura_0xE8F3
-	bounds: 1951, 4, 128, 128
+	bounds: 1301, 1431, 128, 128
 Bravura_0xE8F4
-	bounds: 2081, 4, 128, 128
+	bounds: 1431, 1561, 128, 128
 Bravura_0xE8F5
-	bounds: 2211, 4, 128, 128
+	bounds: 1561, 1691, 128, 128
 Bravura_0xE8F6
-	bounds: 2341, 4, 128, 128
+	bounds: 1691, 1821, 128, 128
 Bravura_0xE8F7
-	bounds: 2471, 4, 128, 128
+	bounds: 1, 1, 128, 128
 Bravura_0xE8F8
-	bounds: 2601, 4, 128, 128
+	bounds: 131, 131, 128, 128
 white-pixel
-	bounds: 1, 1, 1, 1
+	bounds: 261, 388, 1, 1

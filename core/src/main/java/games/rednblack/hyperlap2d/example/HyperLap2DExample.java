@@ -38,13 +38,13 @@ public class HyperLap2DExample extends ApplicationAdapter {
         //Retrieve from root a particular entity from its unique name
         int skull3 = root.getChild("C3-4-0").getEntity();
         int skullMisc = root.getChild("D3-4-0").getEntity();
-
+/*
         //Load ActionData from Actions Library of the project
         ActionData actionData = mSceneLoader.loadActionFromLibrary("test");
 
         //Attach action to the entity
         Actions.addAction(skull3, actionData, mSceneLoader.getEngine());
-        Actions.addAction(skullMisc, actionData, mSceneLoader.getEngine());
+        Actions.addAction(skullMisc, actionData, mSceneLoader.getEngine());*/
     }
 
     @Override
