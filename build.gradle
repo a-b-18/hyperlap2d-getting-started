@@ -7,6 +7,7 @@ buildscript {
 		maven { url "https://plugins.gradle.org/m2/" }
 	}
 	dependencies {
+        classpath "org.jetbrains.kotlin:kotlin-gradle-plugin:$kotlinVersion"
 		classpath "com.android.tools.build:gradle:$androidPluginVersion"
 		classpath "com.mobidevelop.robovm:robovm-gradle-plugin:$robovmVersion"
 		classpath "org.wisepersist:gwt-gradle-plugin:$gwtPluginVersion"
